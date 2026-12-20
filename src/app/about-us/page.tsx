@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import teamMemberA from "@/assets/profile/CEO.jpeg";
-// import teamMemberB from "@/assets/profile/Marketing Head.jpeg";
-import teamMemberB from "@/assets/reviews/manIcon.png"
+import teamMemberA from "@/assets/profile/ceo-new.webp";
+import teamMemberB from "@/assets/profile/marketing-head-new.webp";
 import { aboutUs, mission, whyCapitalCare } from "./content";
 
 export const metadata: Metadata = {
@@ -23,16 +22,16 @@ export const metadata: Metadata = {
 const team = [
   {
     name: "Rishabh Singh",
-    role: "Founder & CEO",
+    role: "CEO",
     image: teamMemberA,
-    link: 'https://in.linkedin.com/company/linkedin/jobs',
+    link: 'https://www.linkedin.com/in/rishabh-singh-213ba8401',
     aboutUs: "/",
   },
   {
-    name: "Shiva Singh",
-    role: "Marketing Head",
+    name: "Sudhanshu Singh",
+    role: "Functional Head",
     image: teamMemberB,
-    link: "https://www.linkedin.com/in/shiva-thakur-7841b2389?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+    link: "https://www.linkedin.com/in/sudhanshu-singh1905/",
     aboutUs: "/",
   },
 ];
@@ -112,7 +111,7 @@ export default function AboutUsPage() {
                 <p className="text-sm font-medium text-cyan-100">{member.role}</p>
 
                 <div className="mt-4 inline-flex h-9 w-9 items-center justify-center rounded-md bg-white text-blue-900">
-                  <Link href={member.link} target="_blank" className="text-sm font-bold">in</Link>
+                  <Link href={member.link} target="_blank" rel="noopener noreferrer" className="text-sm font-bold">in</Link>
                 </div>
 
                 {/* <div className="mt-5">
