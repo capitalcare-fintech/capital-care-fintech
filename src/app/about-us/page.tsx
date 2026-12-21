@@ -22,14 +22,14 @@ export const metadata: Metadata = {
 const team = [
   {
     name: "Rishabh Singh",
-    role: "CEO",
+    role: "Founder & CEO",
     image: teamMemberA,
     link: 'https://www.linkedin.com/in/rishabh-singh-213ba8401',
     aboutUs: "/",
   },
   {
     name: "Sudhanshu Singh",
-    role: "Functional Head",
+    role: "Functional Head - Sales Strategy & Business Development",
     image: teamMemberB,
     link: "https://www.linkedin.com/in/sudhanshu-singh1905/",
     aboutUs: "/",
