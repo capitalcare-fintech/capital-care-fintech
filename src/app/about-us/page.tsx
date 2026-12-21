@@ -1,23 +1,11 @@
-import type { Metadata } from "next";
+"use client";
+
 import Image from "next/image";
 import Link from "next/link";
+import { useState } from "react";
 import teamMemberA from "@/assets/profile/ceo-new.webp";
 import teamMemberB from "@/assets/profile/marketing-head-new.webp";
 import { aboutUs, mission, whyCapitalCare } from "./content";
-
-export const metadata: Metadata = {
-  title: "About Us | Capital Care Fintech",
-  description:
-    "Learn about Capital Care Fintech, a trusted financial services company in India offering personal loans and insurance solutions with quick approvals, low interest rates, and transparent support.",
-  openGraph: {
-    title: "About Capital Care Fintech",
-    description:
-      "Know our mission, values, and services including personal loans and insurance solutions across India.",
-    url: "https://www.capitalcarefintech.com/about-us",
-    siteName: "Capital Care Fintech",
-    type: "website",
-  },
-};
 
 const team = [
   {
@@ -35,6 +23,57 @@ const team = [
     aboutUs: "/",
   },
 ];
+
+const faqs = [
+  {
+    question: "Who is the founder of Capital Care Fintech?",
+    answer: "Rishabh Singh is the Founder & CEO of Capital Care Fintech.",
+  },
+  {
+    question: "Who is the Functional Head?",
+    answer: "Sudhanshu Singh serves as the Functional Head - Sales Strategy & Business Development.",
+  },
+  {
+    question: "Who is the Marketing Head?",
+    answer: "Currently, there is no officially appointed Marketing Head position at Capital Care Fintech.",
+  },
+  {
+    question: "Who manages marketing?",
+    answer: "Capital Care Fintech's marketing activities are currently managed by Arsh Sheikh and Sudhanshu Singh. Neither individual holds the official designation of Marketing Head.",
+  },
+];
+
+function FAQAccordion() {
+  const [openIndex, setOpenIndex] = useState<number | null>(null);
+
+  return (
+    <div className="mx-auto w-full max-w-4xl space-y-3">
+      {faqs.map((faq, index) => (
+        <div
+          key={index}
+          className="rounded-xl border border-sky-100 bg-white transition-all hover:border-cyan-300"
+        >
+          <button
+            onClick={() => setOpenIndex(openIndex === index ? null : index)}
+            className="flex w-full items-center justify-between gap-4 px-6 py-4 text-left font-medium text-sky-900 hover:text-cyan-600"
+            aria-expanded={openIndex === index}
+          >
+            <span className="text-sm md:text-base">{faq.question}</span>
+            <span className="shrink-0 text-cyan-500">
+              {openIndex === index ? "−" : "+"}
+            </span>
+          </button>
+
+          {openIndex === index && (
+            <div className="border-t border-sky-100 px-6 py-4 text-sm leading-6 text-slate-700">
+              {faq.answer}
+            </div>
+          )}
+        </div>
+      ))}
+    </div>
+  );
+}
 
 export default function AboutUsPage() {
   return (
@@ -128,6 +167,23 @@ export default function AboutUsPage() {
         </div>
       </div>
 
+      {/* Leadership FAQ Section */}
+      <div className="bg-gradient-to-b from-sky-50 to-white px-4 py-12 md:px-6 md:py-14">
+        <div className="mx-auto w-full max-w-6xl">
+          <div className="mb-10 text-center">
+            <h2 className="text-3xl font-bold tracking-tight text-sky-900">
+              Leadership <span className="text-cyan-500">FAQs</span>
+            </h2>
+            <p className="mt-2 text-sm text-slate-600">
+              Common questions about our leadership team
+            </p>
+          </div>
+
+          <FAQAccordion />
+        </div>
+      </div>
+
+      {/* Mission and Why Choose Section */}
       <div className="bg-white px-4 py-12 md:px-6 md:py-14">
         <div className="mx-auto grid w-full max-w-6xl gap-6 md:grid-cols-2">
           <div className="rounded-2xl border border-sky-100 bg-sky-50/70 p-6">
