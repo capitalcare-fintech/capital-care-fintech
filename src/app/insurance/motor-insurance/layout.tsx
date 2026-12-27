@@ -2,10 +2,12 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 
 export const metadata: Metadata = {
-  title: "Motor Insurance in India | Car & Bike Cover | Capital Care",
+  title: "Motor Insurance in Faridabad & Delhi NCR",
   description:
-    "Get motor insurance for car and bike with third-party and comprehensive plans. Compare add-ons, claim options, and renew policy online quickly.",
+    "Car and bike motor insurance in Faridabad and Delhi NCR. Compare third-party and comprehensive plans and renew online.",
   keywords: [
+    "motor insurance in faridabad",
+    "motor insurance in delhi ncr",
     "motor insurance",
     "car insurance",
     "bike insurance",
@@ -23,7 +25,7 @@ export const metadata: Metadata = {
     canonical: "https://www.capitalcarefintech.com/insurance/motor-insurance",
   },
   openGraph: {
-    title: "Motor Insurance in India | Capital Care",
+    title: "Motor Insurance in Faridabad & Delhi NCR | Capital Care Fintech",
     description:
       "Compare third-party and comprehensive motor plans with add-ons and streamlined claim support.",
     url: "https://www.capitalcarefintech.com/insurance/motor-insurance",
@@ -32,7 +34,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Motor Insurance in India | Capital Care",
+    title: "Motor Insurance in Faridabad & Delhi NCR | Capital Care Fintech",
     description: "Buy or renew car and bike insurance online with flexible coverage options.",
   },
   robots: {

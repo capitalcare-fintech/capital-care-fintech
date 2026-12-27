@@ -2,10 +2,12 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 
 export const metadata: Metadata = {
-  title: "Home Loan in India | Best Rates & EMI Options | Capital Care",
+  title: "Home Loan in Faridabad & Delhi NCR",
   description:
-    "Explore home loan options with competitive interest rates, flexible EMI tenure, and simple documentation. Apply online for property purchase or balance transfer.",
+    "Home loans in Faridabad, Delhi NCR, Gurugram and Noida with competitive rates and flexible EMI. Compare options for purchase or balance transfer.",
   keywords: [
+    "home loan in faridabad",
+    "home loan in delhi ncr",
     "home loan",
     "apply home loan online",
     "home loan interest rate",
@@ -23,7 +25,7 @@ export const metadata: Metadata = {
     canonical: "https://www.capitalcarefintech.com/loans/home-loan",
   },
   openGraph: {
-    title: "Home Loan in India | Capital Care",
+    title: "Home Loan in Faridabad & Delhi NCR | Capital Care Fintech",
     description:
       "Compare home loan options, rates, and tenure with guided support from application to disbursal.",
     url: "https://www.capitalcarefintech.com/loans/home-loan",
@@ -32,7 +34,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Home Loan in India | Capital Care",
+    title: "Home Loan in Faridabad & Delhi NCR | Capital Care Fintech",
     description: "Apply online for home loan with competitive rates and flexible EMI plans.",
   },
   robots: {

@@ -2,10 +2,12 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 
 export const metadata: Metadata = {
-  title: "Loan Against Property in India | LAP Rates | Capital Care",
+  title: "Loan Against Property in Faridabad & Delhi NCR",
   description:
-    "Unlock your property value with Loan Against Property for business, education, or debt consolidation. Check LAP eligibility, rates, and apply online.",
+    "Loan Against Property in Faridabad and Delhi NCR for business, education or debt consolidation. Check LAP eligibility and rates.",
   keywords: [
+    "loan against property in faridabad",
+    "loan against property in delhi ncr",
     "loan against property",
     "lap loan",
     "property backed loan",
@@ -23,7 +25,7 @@ export const metadata: Metadata = {
     canonical: "https://www.capitalcarefintech.com/loans/loan-against-property",
   },
   openGraph: {
-    title: "Loan Against Property in India | Capital Care",
+    title: "Loan Against Property in Faridabad & Delhi NCR | Capital Care Fintech",
     description:
       "Get secured funding against property with flexible tenure and transparent lender charges.",
     url: "https://www.capitalcarefintech.com/loans/loan-against-property",
@@ -32,7 +34,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Loan Against Property in India | Capital Care",
+    title: "Loan Against Property in Faridabad & Delhi NCR | Capital Care Fintech",
     description: "Apply for LAP online with guided documentation and profile-based lender options.",
   },
   robots: {

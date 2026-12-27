@@ -2,10 +2,12 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 
 export const metadata: Metadata = {
-  title: "Life Insurance in India | Term & Savings Plans | Capital Care",
+  title: "Life Insurance in Faridabad & Delhi NCR",
   description:
-    "Compare life insurance plans including term insurance and savings plans. Protect your family with nominee payout options and optional rider benefits.",
+    "Compare term and life insurance plans in Faridabad and Delhi NCR to protect your family with flexible payout options.",
   keywords: [
+    "life insurance in faridabad",
+    "life insurance in delhi ncr",
     "life insurance",
     "term insurance",
     "best term insurance plan",
@@ -23,7 +25,7 @@ export const metadata: Metadata = {
     canonical: "https://www.capitalcarefintech.com/insurance/life-insurance",
   },
   openGraph: {
-    title: "Life Insurance in India | Capital Care",
+    title: "Life Insurance in Faridabad & Delhi NCR | Capital Care Fintech",
     description:
       "Find suitable life insurance plans with flexible payout options and strong family financial protection.",
     url: "https://www.capitalcarefintech.com/insurance/life-insurance",
@@ -32,7 +34,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Life Insurance in India | Capital Care",
+    title: "Life Insurance in Faridabad & Delhi NCR | Capital Care Fintech",
     description: "Choose term and savings plans with optional rider coverage and easy online application.",
   },
   robots: {

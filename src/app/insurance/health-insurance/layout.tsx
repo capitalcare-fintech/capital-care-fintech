@@ -2,10 +2,12 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 
 export const metadata: Metadata = {
-  title: "Health Insurance in India | Family Mediclaim Plans | Capital Care",
+  title: "Health Insurance in Faridabad & Delhi NCR",
   description:
-    "Compare health insurance plans for individuals, families, and seniors. Get cashless hospitalization, tax benefits, and affordable mediclaim options.",
+    "Compare health insurance and family mediclaim plans in Faridabad and Delhi NCR with cashless hospitalization and tax benefits.",
   keywords: [
+    "health insurance in faridabad",
+    "health insurance in delhi ncr",
     "health insurance",
     "best health insurance in india",
     "family health insurance",
@@ -23,7 +25,7 @@ export const metadata: Metadata = {
     canonical: "https://www.capitalcarefintech.com/insurance/health-insurance",
   },
   openGraph: {
-    title: "Health Insurance in India | Capital Care",
+    title: "Health Insurance in Faridabad & Delhi NCR | Capital Care Fintech",
     description:
       "Explore health insurance plans with cashless treatment, tax benefits, and flexible sum insured options.",
     url: "https://www.capitalcarefintech.com/insurance/health-insurance",
@@ -32,7 +34,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Health Insurance in India | Capital Care",
+    title: "Health Insurance in Faridabad & Delhi NCR | Capital Care Fintech",
     description: "Compare family and individual health plans and apply online in minutes.",
   },
   robots: {
