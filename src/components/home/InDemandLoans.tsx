@@ -79,7 +79,7 @@ export function InDemandLoans() {
 
               <div className="relative mt-3">
                 <div className="flex items-center justify-between gap-3">
-                  <div className={["text-2xl font-semibold", tone.title].join(" ")}>{card.title}</div>
+                  <div className={["text-[28px] leading-tight font-semibold", tone.title].join(" ")}>{card.title}</div>
                   <Link
                     href={card.applyHref}
                     onClick={(event) => event.stopPropagation()}
@@ -91,8 +91,8 @@ export function InDemandLoans() {
                     Apply now
                   </Link>
                 </div>
-                <div className="mt-2 text-sm text-slate-700">{card.subtitle}</div>
-                <div className="mt-4 text-xs font-semibold uppercase tracking-widest text-slate-600">
+                <div className="mt-2 text-base text-slate-700">{card.subtitle}</div>
+                <div className="mt-4 text-sm font-semibold uppercase tracking-widest text-slate-600">
                   Explore →
                 </div>
               </div>
