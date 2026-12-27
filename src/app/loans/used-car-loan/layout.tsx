@@ -2,10 +2,12 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 
 export const metadata: Metadata = {
-  title: "Used Car Loan in India | Second Hand Car Finance | Capital Care",
+  title: "Used Car Loan in Faridabad & Delhi NCR",
   description:
-    "Get used car loan online with competitive interest rates, flexible EMI options, and quick documentation support. Finance your second hand car with ease.",
+    "Used and second-hand car loans in Faridabad and Delhi NCR with flexible EMI options and quick documentation support.",
   keywords: [
+    "used car loan in faridabad",
+    "used car loan in delhi ncr",
     "used car loan",
     "second hand car loan",
     "pre owned car loan",
@@ -23,7 +25,7 @@ export const metadata: Metadata = {
     canonical: "https://www.capitalcarefintech.com/loans/used-car-loan",
   },
   openGraph: {
-    title: "Used Car Loan in India | Capital Care",
+    title: "Used Car Loan in Faridabad & Delhi NCR | Capital Care Fintech",
     description:
       "Finance your pre-owned car with flexible EMI and transparent used car loan processing.",
     url: "https://www.capitalcarefintech.com/loans/used-car-loan",
@@ -32,7 +34,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Used Car Loan in India | Capital Care",
+    title: "Used Car Loan in Faridabad & Delhi NCR | Capital Care Fintech",
     description: "Apply for second hand car loan online with easy eligibility and documentation.",
   },
   robots: {
