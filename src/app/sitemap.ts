@@ -27,6 +27,9 @@ const IMPORTANT_ROUTES = [
   "/personal-loan-in-faridabad",
   "/home-loan-in-faridabad",
   "/business-loan-in-faridabad",
+
+  "/blog/cibil-score-kam-hai-loan-milega",
+  "/blog/faridabad-me-home-loan-documents",
 ] as const;
 
 export default function sitemap(): MetadataRoute.Sitemap {
