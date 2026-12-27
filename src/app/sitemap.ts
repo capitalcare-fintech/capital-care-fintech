@@ -9,11 +9,6 @@ const IMPORTANT_ROUTES = [
   "/partners",
   "/credit-score",
   "/become-partner",
-  "/become-partner/register",
-  "/partner-login",
-  "/partner-apply",
-  "/sign-in",
-  "/sign-up",
   "/privacy-policy",
   "/terms-and-conditions",
   "/disclaimer",
@@ -25,20 +20,9 @@ const IMPORTANT_ROUTES = [
   "/loans/new-car-loan",
   "/loans/used-car-loan",
 
-  "/loans/personal-loan/apply",
-  "/loans/business-loan/apply",
-  "/loans/loan-against-property/apply",
-  "/loans/home-loan/apply",
-  "/loans/new-car-loan/apply",
-  "/loans/used-car-loan/apply",
-
   "/insurance/health-insurance",
   "/insurance/life-insurance",
   "/insurance/motor-insurance",
-
-  "/insurance/health-insurance/apply",
-  "/insurance/life-insurance/apply",
-  "/insurance/motor-insurance/apply",
 ] as const;
 
 export default function sitemap(): MetadataRoute.Sitemap {
