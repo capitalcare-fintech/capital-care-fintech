@@ -44,10 +44,6 @@ export const metadata: Metadata = {
   },
 };
 
-export default function PersonalLoanLayout({
-  children,
-}: {
-  children: ReactNode;
-}) {
+export default function PersonalLoanLayout({ children }: { children: ReactNode }) {
   return children;
 }
