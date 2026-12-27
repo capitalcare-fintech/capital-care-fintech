@@ -39,8 +39,8 @@ export function HowItWorks() {
         transition={{ duration: 0.45, ease: easeOut }}
         className="mb-10 text-center"
       >
-        <p className="text-xs font-semibold uppercase tracking-widest text-sky-600">Simple process</p>
-        <h2 className="mt-1 text-2xl font-bold tracking-tight text-slate-900 md:text-3xl">
+        <p className="text-sm font-semibold uppercase tracking-widest text-sky-600">Simple process</p>
+        <h2 className="mt-1 text-[28px] leading-tight font-bold tracking-tight text-slate-900 md:text-[34px]">
           Loan Provision Walkthrough
         </h2>
         <p className="mx-auto mt-2 max-w-xl text-base text-slate-600">
