@@ -21,22 +21,49 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Capital Care Fintech | Loans & Insurance Services in India",
-  description: "Capital Care Fintech offers personal loan services with instant approval, low interest rates, and minimal documentation for salaried and self-employed individuals, plus life, health, vehicle, and family protection insurance services.",
-  robots: {
-    index: true,
-    follow: true,
+  metadataBase: new URL("https://www.capitalcarefintech.com"),
+  title: {
+    default: "Capital Care Fintech | Loans & Insurance in Faridabad, Delhi NCR",
+    template: "%s | Capital Care Fintech",
   },
-  openGraph:{
-    title: "CapitalCare | Fintech",
-    description: "Personal loan and insurance services in India with fast approvals, low interest rates, minimal documentation, and secure transparent support.",
+  description: "Capital Care Fintech helps you compare personal, home, business and car loans plus health, life and motor insurance in Faridabad and Delhi NCR. Quick eligibility check, subject to bank/NBFC approval.",
+  alternates: { canonical: "/" },
+  robots: { index: true, follow: true },
+  openGraph: {
+    type: "website",
+    locale: "en_IN",
+    title: "Capital Care Fintech | Loans & Insurance in Faridabad, Delhi NCR",
+    description: "Compare loans and insurance with simple, transparent support in Faridabad and Delhi NCR. Quick eligibility check, subject to bank/NBFC approval.",
     url: "https://www.capitalcarefintech.com",
-    siteName: "CapitalCare Fintech",
+    siteName: "Capital Care Fintech",
   },
-  
+  twitter: {
+    card: "summary_large_image",
+    title: "Capital Care Fintech | Loans & Insurance in Faridabad, Delhi NCR",
+    description: "Compare loans and insurance with simple, transparent support in Faridabad and Delhi NCR.",
+  },
 };
 
-const themeInitScript = `(function(){try{var t=localStorage.getItem('capitalcare-theme');if(t==='dark')document.documentElement.classList.add('dark');else document.documentElement.classList.remove('dark');}catch(e){}})();`;
+const localBusinessSchema = {
+  "@context": "https://schema.org",
+  "@type": "FinancialService",
+  name: "Capital Care Fintech",
+  url: "https://www.capitalcarefintech.com",
+  telephone: "+91-9205559500",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "TF-12, Third Floor, Varun Tower, Sector 20B, Mathura Road",
+    addressLocality: "Faridabad",
+    addressRegion: "Haryana",
+    postalCode: "121007",
+    addressCountry: "IN",
+  },
+  areaServed: ["Faridabad", "Delhi", "Delhi NCR", "Gurugram", "Noida", "Greater Noida", "Ballabhgarh", "Palwal", "Sohna", "Varanasi"],
+  sameAs: [
+    "https://www.linkedin.com/company/capital-care-fintech/",
+    "https://www.instagram.com/digital_capitalcare_fintech",
+  ],
+};
 
 export default function RootLayout({
   children,
@@ -45,35 +72,32 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <head>
-        {/* Single icon: Chromium ignores media on rel=icon (last link won). FaviconBrowserScheme sets href from matchMedia. */}
-        <link
-          id="theme-favicon"
-          rel="icon"
-          href="/faviconLight.png"
-        />
-        <Script
-          id="theme-init"
-          strategy="beforeInteractive"
-          dangerouslySetInnerHTML={{ __html: themeInitScript }}
-        />
-      </head>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased transition-colors duration-300`}
+        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         <ThemeProvider>
           <SidebarProvider>
             <FaviconBrowserScheme />
-            <div className="min-h-screen bg-sky-50 text-slate-900 transition-colors duration-300 dark:bg-slate-950 dark:text-slate-100">
-              <div className="pointer-events-none fixed inset-0 -z-10 opacity-90 transition-opacity duration-300 dark:opacity-40 [background:radial-gradient(1100px_circle_at_20%_10%,rgba(56,189,248,0.16),transparent_55%),radial-gradient(1000px_circle_at_80%_20%,rgba(99,102,241,0.10),transparent_55%),radial-gradient(900px_circle_at_50%_90%,rgba(14,165,233,0.10),transparent_55%)]" />
-              <Navbar />
-              <Analytics />
-              <main>{children}</main>
-              <FooterShell />
-              <Sidebar />
-            </div>
+            <Navbar />
+            <Sidebar />
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }} />
+            <main>{children}</main>
+            <FooterShell />
           </SidebarProvider>
         </ThemeProvider>
+        <Analytics />
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=G-0D2PZ2NH3Z"
+          strategy="afterInteractive"
+        />
+        <Script id="google-analytics" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-0D2PZ2NH3Z');
+          `}
+        </Script>
       </body>
     </html>
   );
