@@ -23,6 +23,10 @@ const IMPORTANT_ROUTES = [
   "/insurance/health-insurance",
   "/insurance/life-insurance",
   "/insurance/motor-insurance",
+
+  "/personal-loan-in-faridabad",
+  "/home-loan-in-faridabad",
+  "/business-loan-in-faridabad",
 ] as const;
 
 export default function sitemap(): MetadataRoute.Sitemap {
