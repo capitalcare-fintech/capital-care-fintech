@@ -65,6 +65,8 @@ const localBusinessSchema = {
   ],
 };
 
+const themeInitScript = `(function(){try{var t=localStorage.getItem('capitalcare-theme');if(t==='dark'){document.documentElement.classList.add('dark')}}catch(e){}})();`;
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -72,32 +74,36 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
+      <head>
+        {/* Single icon: Chromium ignores media on rel=icon (last link won). FaviconBrowserScheme sets href by prefers-color-scheme. */}
+        <link
+          id="theme-favicon"
+          rel="icon"
+          href="/faviconLight.png"
+        />
+        <Script
+          id="theme-init"
+          strategy="beforeInteractive"
+          dangerouslySetInnerHTML={{ __html: themeInitScript }}
+        />
+      </head>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} antialiased transition-colors duration-300`}
       >
         <ThemeProvider>
           <SidebarProvider>
             <FaviconBrowserScheme />
-            <Navbar />
-            <Sidebar />
-            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }} />
-            <main>{children}</main>
-            <FooterShell />
+            <div className="min-h-screen bg-sky-50 text-slate-900 transition-colors duration-300 dark:bg-slate-950 dark:text-slate-50">
+              <div className="pointer-events-none fixed inset-0 -z-10 opacity-90 transition-opacity duration-300 dark:opacity-60" />
+              <Navbar />
+              <Analytics />
+              <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }} />
+              <main>{children}</main>
+              <FooterShell />
+              <Sidebar />
+            </div>
           </SidebarProvider>
         </ThemeProvider>
-        <Analytics />
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-0D2PZ2NH3Z"
-          strategy="afterInteractive"
-        />
-        <Script id="google-analytics" strategy="afterInteractive">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'G-0D2PZ2NH3Z');
-          `}
-        </Script>
       </body>
     </html>
   );
