@@ -2,16 +2,18 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 
 export const metadata: Metadata = {
-  title: "Business Loan in India | Fast Working Capital | Capital Care",
+  title: "Business Loan in Faridabad & Delhi NCR",
   description:
-    "Get business loan solutions for working capital, expansion, machinery, and cash flow. Compare lender offers and apply online with guided documentation.",
+    "Business and MSME loans in Faridabad and Delhi NCR for working capital, expansion and machinery. Compare lender offers, subject to bank/NBFC approval.",
   keywords: [
+    "business loan in faridabad",
+    "business loan in delhi ncr",
     "business loan",
-    "business loan online",
-    "working capital loan",
     "msme loan",
+    "sme loan",
+    "working capital loan",
+    "business loan online",
     "small business loan",
-    "startup business loan",
     "business expansion loan",
     "loan for proprietorship",
     "loan for partnership firm",
@@ -23,7 +25,7 @@ export const metadata: Metadata = {
     canonical: "https://www.capitalcarefintech.com/loans/business-loan",
   },
   openGraph: {
-    title: "Business Loan in India | Capital Care",
+    title: "Business Loan in Faridabad & Delhi NCR | Capital Care Fintech",
     description:
       "Compare business loan offers for working capital and expansion with transparent processing.",
     url: "https://www.capitalcarefintech.com/loans/business-loan",
@@ -32,7 +34,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Business Loan in India | Capital Care",
+    title: "Business Loan in Faridabad & Delhi NCR | Capital Care Fintech",
     description:
       "Apply for business loans online with profile-based eligibility and quick lender matching.",
   },
