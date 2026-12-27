@@ -2,10 +2,12 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 
 export const metadata: Metadata = {
-  title: "New Car Loan in India | Best Car Finance Deals | Capital Care",
+  title: "New Car Loan in Faridabad & Delhi NCR",
   description:
-    "Apply for new car loan online with competitive rates, flexible EMI plans, and easy documentation. Compare car finance options and get quick processing.",
+    "New car loans in Faridabad and Delhi NCR with competitive rates and flexible EMI plans. Compare car finance options online.",
   keywords: [
+    "car loan in faridabad",
+    "car loan in delhi ncr",
     "new car loan",
     "car loan online",
     "new car finance",
@@ -23,7 +25,7 @@ export const metadata: Metadata = {
     canonical: "https://www.capitalcarefintech.com/loans/new-car-loan",
   },
   openGraph: {
-    title: "New Car Loan in India | Capital Care",
+    title: "New Car Loan in Faridabad & Delhi NCR | Capital Care Fintech",
     description:
       "Find suitable new car finance offers with transparent charges and flexible repayment options.",
     url: "https://www.capitalcarefintech.com/loans/new-car-loan",
@@ -32,7 +34,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "New Car Loan in India | Capital Care",
+    title: "New Car Loan in Faridabad & Delhi NCR | Capital Care Fintech",
     description: "Apply online for new car loan with easy steps and lender comparison support.",
   },
   robots: {
