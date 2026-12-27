@@ -26,21 +26,21 @@ export const metadata: Metadata = {
     default: "Capital Care Fintech | Loans & Insurance in Faridabad, Delhi NCR",
     template: "%s | Capital Care Fintech",
   },
-  description: "Capital Care Fintech helps you compare personal, home, business and car loans plus health, life and motor insurance in Faridabad and Delhi NCR. Quick eligibility check, subject to bank/NBFC approval.",
+  description: "Capital Care Fintech helps you compare personal, home, business and car loans plus health, life and motor insurance. Primary focus Delhi NCR — Faridabad, Gurugram, Noida, Palwal — with service across PAN India. Quick eligibility check, subject to bank/NBFC approval.",
   alternates: { canonical: "/" },
   robots: { index: true, follow: true },
   openGraph: {
     type: "website",
     locale: "en_IN",
     title: "Capital Care Fintech | Loans & Insurance in Faridabad, Delhi NCR",
-    description: "Compare loans and insurance with simple, transparent support in Faridabad and Delhi NCR. Quick eligibility check, subject to bank/NBFC approval.",
+    description: "Compare loans and insurance with simple, transparent support. Primary focus Delhi NCR, service PAN India. Quick eligibility check, subject to bank/NBFC approval.",
     url: "https://www.capitalcarefintech.com",
     siteName: "Capital Care Fintech",
   },
   twitter: {
     card: "summary_large_image",
     title: "Capital Care Fintech | Loans & Insurance in Faridabad, Delhi NCR",
-    description: "Compare loans and insurance with simple, transparent support in Faridabad and Delhi NCR.",
+    description: "Compare loans and insurance. Primary focus Delhi NCR, service PAN India.",
   },
 };
 
@@ -58,7 +58,7 @@ const localBusinessSchema = {
     postalCode: "121007",
     addressCountry: "IN",
   },
-  areaServed: ["Faridabad", "Delhi", "Delhi NCR", "Gurugram", "Noida", "Greater Noida", "Ballabhgarh", "Palwal", "Sohna", "Varanasi"],
+  areaServed: ["Faridabad", "Gurugram", "Noida", "Greater Noida", "Delhi", "Delhi NCR", "Ballabhgarh", "Palwal", "Sohna", "India"],
   sameAs: [
     "https://www.linkedin.com/company/capital-care-fintech/",
     "https://www.instagram.com/digital_capitalcare_fintech",
