@@ -202,7 +202,7 @@ export function InsuranceSection() {
     { title: "Travel Insurance", desc: "Overseas medical, trip cancellation and baggage cover — including Schengen visa-compliant plans. Ask us before you travel.", href: "/insurance/travel-insurance" },
   ];
   return (
-    <section className="w-full bg-linear-to-b from-teal-50/60 via-white to-sky-50/70 px-4 py-14 md:px-6 md:py-16">
+    <section id="insurance" className="w-full scroll-mt-24 bg-linear-to-b from-teal-50/60 via-white to-sky-50/70 px-4 py-14 md:px-6 md:py-16">
       <div className="mx-auto max-w-7xl">
         <div className="mb-10 text-center">
           <p className="cc-eyebrow">Insurance, Explained Simply</p>
@@ -218,6 +218,10 @@ export function InsuranceSection() {
               <Link href={i.href} className="cc-btn cc-btn-primary mt-4 w-full">Explore {i.title}</Link>
             </article>
           ))}
+        </div>
+        <div className="mt-8 flex flex-wrap justify-center gap-3">
+          <Link href="/insurance" className="cc-btn cc-btn-primary">All Insurance Plans Dekhein</Link>
+          <Link href="/insurance#insurance-blogs" className="cc-btn cc-btn-secondary">Insurance Blogs Padhein</Link>
         </div>
       </div>
       <InsuranceDetails variant="health" />
