@@ -20,7 +20,7 @@ export function Footer() {
           <div>
             <Image
               src={capitalCareLogo}
-              alt="Capital Care"
+              alt="Capital Care Fintech logo"
               className="h-18 w-auto object-contain"
             />
             <div className="mt-8 space-y-2">
@@ -45,7 +45,7 @@ export function Footer() {
                 </span>
               </a>
               <a
-                href="mailto:info@capitalcare.in"
+                href="mailto:capitalcaregroupfbd@gmail.com"
                 className="flex w-fit items-center gap-2.5 text-slate-700 hover:text-slate-900"
               >
                 <FaEnvelope className="h-3.5 w-3.5" />

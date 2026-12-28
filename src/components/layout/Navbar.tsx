@@ -127,7 +127,7 @@ export function Navbar() {
             <Link href="/" className="flex items-center p-4">
               <Image
                 src={capitalCareLogo}
-                alt="Capital Care"
+                alt="Capital Care Fintech logo"
                 priority
                 className="h-10 w-auto object-contain"
               />
@@ -178,7 +178,7 @@ export function Navbar() {
           >
             <Image
               src={capitalCareLogo}
-              alt="Capital Care"
+              alt="Capital Care Fintech logo"
               priority
               className="h-8 w-auto object-contain"
             />

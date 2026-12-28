@@ -53,6 +53,8 @@ const IMPORTANT_ROUTES = [
   "/blog/term-insurance-kitna-cover-chahiye",
   "/blog/motor-insurance-ncb-fayda",
   "/blog/travel-insurance-kyun-zaroori",
+  "/blog/credit-card-minimum-due-trap",
+  "/blog/home-insurance-kyun-zaroori",
 ] as const;
 
 export default function sitemap(): MetadataRoute.Sitemap {

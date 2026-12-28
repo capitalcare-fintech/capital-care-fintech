@@ -139,7 +139,10 @@ const FAQS = [
 ];
 
 export function FaqTeaser() {
+  const faqSchema = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FAQS.map(({q,a}) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) };
   return (
+    <>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
     <section className="w-full bg-linear-to-b from-white to-sky-50/70 px-4 py-14 md:px-6 md:py-16">
       <div className="mx-auto max-w-4xl">
         <div className="mb-10 text-center">
@@ -163,6 +166,7 @@ export function FaqTeaser() {
         </div>
       </div>
     </section>
+    </>
   );
 }
 
