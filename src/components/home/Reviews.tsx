@@ -1,3 +1,5 @@
+import { REVIEWS } from "@/lib/homeContent";
+
 const GOOGLE_REVIEWS = [
   {
     name: "Suraj Rajput",
@@ -21,11 +23,11 @@ const GOOGLE_REVIEWS = [
   },
 ];
 
-function Stars() {
+function Stars({ rating = 5 }: { rating?: number }) {
   return (
-    <div className="mb-4 flex gap-0.5" aria-label="Rated 5 out of 5 stars">
+    <div className="mb-4 flex gap-0.5" aria-label={`Rated ${rating} out of 5 stars`}>
       {Array.from({ length: 5 }).map((_, i) => (
-        <span key={i} className="text-base leading-4 text-yellow-400">
+        <span key={i} className={`text-base leading-4 ${i < Math.round(rating) ? "text-yellow-400" : "text-slate-300"}`}>
           ★
         </span>
       ))}
@@ -69,6 +71,21 @@ export function Reviews() {
                   {r.name}
                 </div>
                 <div className="text-xs text-slate-500">Google review</div>
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+
+        <h3 className="mb-6 mt-14 text-center text-2xl font-bold text-slate-900">More Customer Reviews</h3>
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          {REVIEWS.map((r) => (
+            <figure key={r.name} className="flex h-full flex-col rounded-xl border border-slate-200 bg-white p-6 shadow-sm transition-colors hover:bg-slate-50">
+              <Stars rating={r.rating} />
+              <blockquote className="mb-6 flex-1 text-sm leading-6 text-slate-600">&ldquo;{r.quote}&rdquo;</blockquote>
+              <div className="mb-4 border-t border-slate-200" />
+              <figcaption>
+                <div className="text-sm font-semibold text-slate-900">{r.name}</div>
+                <div className="text-xs text-slate-500">{r.role} · Customer review · {r.rating}/5</div>
               </figcaption>
             </figure>
           ))}
