@@ -29,14 +29,15 @@ type Product = {
   image: StaticImageData;
   alt: string;
   icon: typeof FaHome;
+  rate?: string;
 };
 
 const PRODUCTS: Product[] = [
-  { title: "Personal Loan", desc: "For emergencies, weddings, travel and big life goals — compare options with transparent rates and no hidden charges.", href: "/loans/personal-loan", image: personalLoan, alt: "Personal loan illustration", icon: FaUserTie },
-  { title: "Home Loan", desc: "Turn your dream home into reality with flexible tenure and guidance at every step of the process.", href: "/loans/home-loan", image: homeLoan, alt: "Home loan illustration", icon: FaHome },
-  { title: "Business Loan", desc: "Capital to expand operations, manage cash flow or invest in new opportunities for your business.", href: "/loans/business-loan", image: businessLoan, alt: "Business loan illustration", icon: FaBriefcase },
-  { title: "Loan Against Property", desc: "Unlock the value of your property for personal or business needs at competitive interest rates.", href: "/loans/loan-against-property", image: propertyImage, alt: "Loan against property illustration", icon: FaLandmark },
-  { title: "Education Loan", desc: "Support your child's studies with a guided application process and clear documentation help.", href: "/blog/education-loan-process", image: educationImage, alt: "Education loan illustration", icon: FaGraduationCap },
+  { title: "Personal Loan", desc: "For emergencies, weddings, travel and big life goals — compare options with transparent rates and no hidden charges.", href: "/loans/personal-loan", image: personalLoan, alt: "Personal loan illustration", icon: FaUserTie, rate: "9.99% onwards*" },
+  { title: "Home Loan", desc: "Turn your dream home into reality with flexible tenure and guidance at every step of the process.", href: "/loans/home-loan", image: homeLoan, alt: "Home loan illustration", icon: FaHome, rate: "8.35% onwards*" },
+  { title: "Business Loan", desc: "Capital to expand operations, manage cash flow or invest in new opportunities for your business.", href: "/loans/business-loan", image: businessLoan, alt: "Business loan illustration", icon: FaBriefcase, rate: "12% onwards*" },
+  { title: "Loan Against Property", desc: "Unlock the value of your property for personal or business needs at competitive interest rates.", href: "/loans/loan-against-property", image: propertyImage, alt: "Loan against property illustration", icon: FaLandmark, rate: "8.95% onwards*" },
+  { title: "Education Loan", desc: "Support your child's studies with a guided application process and clear documentation help.", href: "/blog/education-loan-process", image: educationImage, alt: "Education loan illustration", icon: FaGraduationCap, rate: "9% onwards* (approx.)" },
   { title: "Health Insurance", desc: "Comprehensive health coverage for you and your family with cashless hospitalisation options.", href: "/insurance/health-insurance", image: healthInsurance, alt: "Health insurance illustration", icon: FaHeartbeat },
   { title: "Life Insurance", desc: "Financial protection for your loved ones with flexible plans and long-term benefits.", href: "/insurance/life-insurance", image: lifeInsurance, alt: "Life insurance illustration", icon: FaHandHoldingHeart },
   { title: "Motor Insurance", desc: "Protect your vehicle against accidents, theft and damages with comprehensive motor plans.", href: "/insurance/motor-insurance", image: motorInsurance, alt: "Motor insurance illustration", icon: FaCar },
@@ -55,7 +56,7 @@ export function ProductCards() {
           </p>
         </div>
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          {PRODUCTS.map(({ title, desc, href, image, alt, icon: Icon }) => (
+          {PRODUCTS.map(({ title, desc, href, image, alt, icon: Icon, rate }) => (
             <article
               key={title}
               className="group flex flex-col overflow-hidden rounded-3xl border border-sky-100 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-sky-100"
@@ -69,6 +70,7 @@ export function ProductCards() {
               <div className="flex flex-1 flex-col p-5">
                 <h3 className="text-lg font-bold text-slate-900">{title}</h3>
                 <p className="mt-2 flex-1 text-sm leading-6 text-slate-600">{desc}</p>
+                {rate ? <p className="mt-3 inline-flex w-fit rounded-full bg-teal-50 px-3 py-1 text-sm font-bold text-teal-800">Interest from {rate}</p> : null}
                 <Link href={href} className="cc-btn cc-btn-primary mt-4 w-full">
                   Explore {title}
                 </Link>
@@ -76,6 +78,7 @@ export function ProductCards() {
             </article>
           ))}
         </div>
+        <p className="mt-6 text-center text-xs leading-5 text-slate-500">* Rates indicative, subject to bank/NBFC approval and profile. Home loan balance transfer from 8.35% onwards*. Final rate and approval depend on eligibility and lender policy — not guaranteed.</p>
       </div>
     </section>
   );
@@ -107,10 +110,8 @@ export function PalwalBanner() {
               <Link href="/contact-us" className="cc-btn cc-btn-outline-light">Contact Us</Link>
             </div>
           </div>
-          <div className="hidden justify-center md:flex">
-            <div className="flex h-44 w-44 items-center justify-center rounded-full border-4 border-white/25 bg-white/10 backdrop-blur">
-              <FaShieldAlt className="h-24 w-24 text-white/90" aria-hidden="true" />
-            </div>
+          <div className="relative mx-auto w-full max-w-md overflow-hidden rounded-3xl border-4 border-white/25 shadow-2xl">
+            <Image src="/assets/palwal-coming-soon.jpg" alt="Capital Care Fintech coming soon to Palwal — famous Palwal landmark" width={800} height={1000} quality={80} sizes="(max-width: 768px) 100vw, 420px" className="h-auto w-full object-cover" />
           </div>
         </div>
       </div>
@@ -187,6 +188,39 @@ export function CtaBand() {
           <p className="mt-4 text-xs text-sky-100/70">Approvals are subject to bank/NBFC eligibility and verification.</p>
         </div>
       </div>
+    </section>
+  );
+}
+
+import InsuranceDetails from "@/components/insurance/InsuranceDetails";
+
+export function InsuranceSection() {
+  const items = [
+    { title: "Health Insurance", desc: "Family floater, individual, senior citizen and top-up plans with cashless hospital options, waiting-period guidance and claim help.", href: "/insurance/health-insurance" },
+    { title: "Life Insurance", desc: "Term, savings, ULIP, child and pension plans to protect family income and liabilities, with nominee claim support.", href: "/insurance/life-insurance" },
+    { title: "Motor Insurance", desc: "Comprehensive and third-party car/bike cover, zero-depreciation and roadside add-ons, renewal and claim assistance.", href: "/insurance/motor-insurance" },
+    { title: "Travel Insurance", desc: "Overseas medical, trip cancellation and baggage cover — including Schengen visa-compliant plans. Ask us before you travel.", href: "/contact-us" },
+  ];
+  return (
+    <section className="w-full bg-linear-to-b from-teal-50/60 via-white to-sky-50/70 px-4 py-14 md:px-6 md:py-16">
+      <div className="mx-auto max-w-7xl">
+        <div className="mb-10 text-center">
+          <p className="cc-eyebrow">Insurance, Explained Simply</p>
+          <h2 className="cc-h2 mt-2">Protect health, family, vehicle <span className="text-teal-700">&amp; travel</span></h2>
+          <p className="cc-lead mx-auto mt-3 max-w-2xl">Compare partner insurer plans with clear benefits, exclusions, documents and claim guidance — service across India.</p>
+        </div>
+        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {items.map((i) => (
+            <article key={i.title} className="flex flex-col rounded-3xl border border-sky-100 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
+              <FaShieldAlt className="h-8 w-8 text-teal-700" aria-hidden="true" />
+              <h3 className="mt-4 text-lg font-bold text-slate-900">{i.title}</h3>
+              <p className="mt-2 flex-1 text-sm leading-6 text-slate-600">{i.desc}</p>
+              <Link href={i.href} className="cc-btn cc-btn-primary mt-4 w-full">Explore {i.title}</Link>
+            </article>
+          ))}
+        </div>
+      </div>
+      <InsuranceDetails variant="health" />
     </section>
   );
 }
