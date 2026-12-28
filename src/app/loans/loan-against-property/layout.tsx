@@ -4,7 +4,7 @@ import type { ReactNode } from "react";
 export const metadata: Metadata = {
   title: "Loan Against Property in Faridabad & Delhi NCR",
   description:
-    "Loan Against Property in Faridabad and Delhi NCR for business, education or debt consolidation. Check LAP eligibility and rates.",
+    "Loan Against Property in Faridabad and Delhi NCR for business, education or debt consolidation. Check Loan Against Property eligibility and rates.",
   keywords: [
     "loan against property in faridabad",
     "loan against property in delhi ncr",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Loan Against Property in Faridabad & Delhi NCR | Capital Care Fintech",
-    description: "Apply for LAP online with guided documentation and profile-based lender options.",
+    description: "Apply for Loan Against Property online with guided documentation and profile-based lender options.",
   },
   robots: {
     index: true,

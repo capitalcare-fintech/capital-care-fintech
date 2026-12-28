@@ -50,11 +50,11 @@ const chargeRows = [
 ];
 
 const loanTypes = [
-  ["LAP for Business Expansion", "Unlock property value for commercial growth and scaling."],
-  ["LAP for Working Capital", "Support short-term and medium-term cash flow needs."],
-  ["LAP for Debt Consolidation", "Consolidate higher-cost obligations into a structured loan."],
-  ["LAP for Education and Medical Needs", "Fund major family requirements with secured borrowing."],
-  ["LAP for Professional Needs", "Useful for professionals requiring larger ticket funding."],
+  ["Loan Against Property for Business Expansion", "Unlock property value for commercial growth and scaling."],
+  ["Loan Against Property for Working Capital", "Support short-term and medium-term cash flow needs."],
+  ["Loan Against Property for Debt Consolidation", "Consolidate higher-cost obligations into a structured loan."],
+  ["Loan Against Property for Education and Medical Needs", "Fund major family requirements with secured borrowing."],
+  ["Loan Against Property for Professional Needs", "Useful for professionals requiring larger ticket funding."],
 ];
 
 const heroHighlights = [
