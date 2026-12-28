@@ -79,10 +79,19 @@ const CLAIM_STEPS = [
   { title: "Track till settlement", desc: "We follow up with the insurer and keep you updated till the claim is settled as per policy terms." },
 ];
 
+
+const INSURANCE_BLOGS = [
+  { href: "/blog/health-insurance-claim-reject-kyun", title: "Health Insurance Claim Reject Kyun Hota Hai?", desc: "Waiting period, non-disclosure aur room rent limit — claim reject ki asli wajah aur bachav.", tag: "Health Insurance" },
+  { href: "/blog/term-insurance-kitna-cover-chahiye", title: "Term Insurance Kitna Cover Lena Chahiye? Asaan Hisaab", desc: "Income, karz aur bachcho ke kharche se apne parivar ke liye sahi cover ka hisaab.", tag: "Life Insurance" },
+  { href: "/blog/motor-insurance-ncb-fayda", title: "Motor Insurance NCB — Claim Na Karne Ka Fayda Kitna?", desc: "No Claim Bonus se premium me kitni chhoot milti hai aur chhota claim kab nahi karna chahiye.", tag: "Motor Insurance" },
+  { href: "/blog/travel-insurance-kyun-zaroori", title: "Travel Insurance Kyun Zaroori Hai?", desc: "Videsh me medical kharcha, trip cancellation aur baggage cover — policy lete waqt kya dekhein.", tag: "Travel Insurance" },
+  { href: "/blog/health-insurance-kyun-zaroori", title: "Health Insurance Kyun Zaroori Hai?", desc: "Kitna cover chahiye aur policy lete waqt waiting period, network hospital aur exclusions kaise check karein.", tag: "Health Insurance" },
+];
+
 export default function InsuranceHubPage() {
   return (
     <main className="w-full overflow-hidden bg-white text-slate-900">
-      <section className="w-full bg-linear-to-r from-[#0b3556] via-[#0e4a6e] to-teal-700 px-4 py-14 text-white md:px-6 md:py-16">
+      <section className="w-full bg-linear-to-r from-[#0b3556] via-[#0e4a6e] to-teal-700 px-4 py-10 text-white md:px-6 md:py-12">
         <div className="mx-auto max-w-4xl text-center">
           <p className="cc-eyebrow text-teal-200">All Insurance, One Place</p>
           <h1 className="mt-2 text-3xl font-bold leading-tight md:text-5xl">
@@ -98,10 +107,16 @@ export default function InsuranceHubPage() {
             </a>
             <Link href="/contact-us" className="cc-btn cc-btn-outline-light">Talk to Our Team</Link>
           </div>
+          <nav aria-label="Insurance types" className="mt-6 flex flex-wrap justify-center gap-2">
+            {PLANS.map((plan) => (
+              <Link key={plan.href} href={plan.href} className="rounded-full bg-white/15 px-4 py-2 text-sm font-semibold text-white ring-1 ring-white/30 transition hover:bg-white hover:text-[#0b3556]">{plan.title}</Link>
+            ))}
+            <Link href="#insurance-blogs" className="rounded-full bg-orange-500 px-4 py-2 text-sm font-semibold text-white transition hover:bg-orange-400">Insurance Blogs</Link>
+          </nav>
         </div>
       </section>
 
-      <section className="w-full bg-linear-to-b from-teal-50/60 via-white to-sky-50/70 px-4 py-14 md:px-6 md:py-16">
+      <section id="insurance-plans" className="w-full scroll-mt-24 bg-linear-to-b from-teal-50/60 via-white to-sky-50/70 px-4 py-10 md:px-6 md:py-14">
         <div className="mx-auto max-w-7xl">
           <div className="mb-10 text-center">
             <p className="cc-eyebrow">Choose Your Cover</p>
@@ -196,6 +211,31 @@ export default function InsuranceHubPage() {
           </div>
         </div>
       </section>
+<section id="insurance-blogs" className="w-full scroll-mt-24 bg-sky-50/70 px-4 py-14 md:px-6 md:py-16">
+        <div className="mx-auto max-w-7xl">
+          <div className="mb-10 text-center">
+            <p className="cc-eyebrow">Insurance Blogs</p>
+            <h2 className="cc-h2 mt-2">Insurance guides, <span className="text-teal-700">simple Hinglish me</span></h2>
+            <p className="cc-lead mx-auto mt-3 max-w-2xl">Policy lene se pehle claim, cover aur NCB jaise zaroori points samajh lein.</p>
+          </div>
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {INSURANCE_BLOGS.map((post) => (
+              <article key={post.href} className="flex flex-col rounded-3xl border border-sky-100 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
+                <span className="inline-flex w-fit rounded-full bg-teal-50 px-3 py-1 text-xs font-bold text-teal-800">{post.tag}</span>
+                <h3 className="mt-4 text-lg font-bold leading-snug text-slate-900">{post.title}</h3>
+                <p className="mt-2 flex-1 text-sm leading-6 text-slate-600">{post.desc}</p>
+                <Link href={post.href} className="mt-4 font-bold text-teal-700 hover:text-[#0b3556]">Padhein →</Link>
+              </article>
+            ))}
+            <article className="flex flex-col justify-center rounded-3xl bg-linear-to-br from-[#0b3556] to-teal-700 p-6 text-white shadow-sm">
+              <h3 className="text-lg font-bold">Saare loan &amp; insurance blogs</h3>
+              <p className="mt-2 flex-1 text-sm leading-6 text-sky-100">Har topic par simple Hinglish guide — PAN India.</p>
+              <Link href="/blog" className="cc-btn cc-btn-light mt-4 w-fit">All Blogs Dekhein</Link>
+            </article>
+          </div>
+        </div>
+      </section>
     </main>
+
   );
 }
