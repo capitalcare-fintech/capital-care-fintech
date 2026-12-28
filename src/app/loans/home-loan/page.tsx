@@ -6,6 +6,7 @@ import homeLoanHeroImage from "@/assets/loans/hl-1.png";
 import homeLoanApplyImage from "@/assets/loans/hl-3.png";
 import homeLoanChargesImage from "@/assets/loans/hl-2.png";
 import { useAuth } from "@/lib/useAuth";
+import LoanRateNote from "@/components/LoanRateNote";
 import { TrustedCustomersStats } from "../../../components/loan/TrustedCustomersStats";
 
 const featureCards = [
@@ -315,6 +316,7 @@ export default function HomeLoanPage() {
           <TrustedCustomersStats />
         </section>
       </div>
-    </main>
+            <LoanRateNote label="Home Loan" rate="8.35%" />
+      </main>
   );
 }
