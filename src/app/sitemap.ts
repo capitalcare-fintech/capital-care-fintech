@@ -30,6 +30,16 @@ const IMPORTANT_ROUTES = [
 
   "/blog", "/blog/cibil-score-kam-hai-loan-milega",
   "/blog/faridabad-me-home-loan-documents",
+  "/blog/personal-loan-eligibility",
+  "/blog/personal-loan-documents-checklist",
+  "/blog/cibil-score-improve-kaise-karein",
+  "/blog/home-loan-vs-rent",
+  "/blog/balance-transfer-se-emi-kam",
+  "/blog/business-loan-documents",
+  "/blog/loan-against-property-guide",
+  "/blog/education-loan-process",
+  "/blog/health-insurance-kyun-zaroori",
+  "/blog/emi-calculator-loan-se-pehle-check",
 ] as const;
 
 export default function sitemap(): MetadataRoute.Sitemap {
