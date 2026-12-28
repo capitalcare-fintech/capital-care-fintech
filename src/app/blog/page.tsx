@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Blog — Loan & Insurance Guides, PAN India",
-  description: "Capital Care Fintech blog: simple Hinglish guides on personal loan, home loan, CIBIL score, business loan and insurance — PAN India.",
+  description: "Capital Care Fintech blog: simple guides on personal loan, home loan, CIBIL score, business loan and insurance for customers across India.",
   alternates: { canonical: "https://www.capitalcarefintech.com/blog" },
 };
 
@@ -36,7 +36,7 @@ export default function Page() {
   return (
     <main className="mx-auto max-w-4xl px-4 py-12">
       <h1 className="text-4xl font-bold">Blog</h1>
-      <p className="mt-3 text-lg text-slate-600">Loan aur insurance ki simple Hinglish guides — PAN India service.</p>
+      <p className="mt-3 text-lg text-slate-600">Simple loan and insurance guides for customers across India.</p>
       <div className="mt-8 grid gap-5">
         {posts.map((post) => (
           <Link key={post.href} href={post.href} className="rounded-2xl border bg-white p-6 shadow-sm hover:shadow">
