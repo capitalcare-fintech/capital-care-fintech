@@ -57,6 +57,18 @@ const ELIGIBILITY = [
   "Final eligibility, rate and amount are decided by the bank/NBFC as per their policy",
 ];
 
+
+const LOAN_BLOGS = [
+  { href: "/blog/personal-loan-reject-kyun-hota-hai", title: "Personal Loan Reject Kyun Hota Hai? Asli Wajah", desc: "FOIR, CIBIL enquiry aur job stability — reject ke asli karan aur uske baad kya karein.", tag: "Personal Loan" },
+  { href: "/blog/personal-loan-eligibility", title: "Personal Loan Eligibility — Salary, CIBIL Aur Age", desc: "Salary, CIBIL score, age aur job experience kitna chahiye, simple Hinglish me.", tag: "Personal Loan" },
+  { href: "/blog/home-loan-prepayment-kab-karein", title: "Home Loan Prepayment Kab Karna Samajhdari Hai?", desc: "EMI kam karein ya tenure? Bonus se prepay karne ka fayda numbers ke saath.", tag: "Home Loan" },
+  { href: "/blog/business-loan-gst-documents", title: "Business Loan Ke Liye GST Documents", desc: "GSTR-3B aur GSTR-1 me kya dikhta hai aur mismatch se file kyun rukti hai.", tag: "Business Loan" },
+  { href: "/blog/loan-against-property-risks", title: "Loan Against Property Ke Risks — Sirf Rate Mat Dekho", desc: "EMI miss, property value aur foreclosure risk pehle samjho, phir loan lo.", tag: "Loan Against Property" },
+  { href: "/blog/education-loan-moratorium-period", title: "Education Loan Moratorium Period — EMI Kab Se?", desc: "Padhai ke dauran interest kaise badhta hai aur repayment kab shuru hoti hai.", tag: "Education Loan" },
+  { href: "/blog/balance-transfer-hidden-charges", title: "Balance Transfer Ke Hidden Charges", desc: "Processing, legal aur foreclosure charges milakar transfer ka fayda hai ya nahi.", tag: "Balance Transfer" },
+  { href: "/blog/cibil-score-improve-kaise-karein", title: "CIBIL Score Improve Kaise Karein? Simple Steps", desc: "EMI time par, credit card usage aur enquiry control se score kaise badhayein.", tag: "Credit Score" },
+];
+
 export default function LoansHubPage() {
   return (
     <main className="w-full overflow-hidden bg-white text-slate-900">
@@ -169,6 +181,27 @@ export default function LoansHubPage() {
           </div>
         </div>
       </section>
+<section id="loan-blogs" className="w-full scroll-mt-24 bg-sky-50/70 px-4 py-14 md:px-6 md:py-16">
+        <div className="mx-auto max-w-7xl">
+          <div className="mb-10 text-center">
+            <p className="cc-eyebrow">Loan Blogs</p>
+            <h2 className="cc-h2 mt-2">Loan guides, <span className="text-teal-700">simple Hinglish me</span></h2>
+            <p className="cc-lead mx-auto mt-3 max-w-2xl">Apply karne se pehle eligibility, documents, rate aur charges samajh lein.</p>
+          </div>
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {LOAN_BLOGS.map((post) => (
+              <article key={post.href} className="flex flex-col rounded-3xl border border-sky-100 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
+                <span className="inline-flex w-fit rounded-full bg-teal-50 px-3 py-1 text-xs font-bold text-teal-800">{post.tag}</span>
+                <h3 className="mt-4 text-lg font-bold leading-snug text-slate-900">{post.title}</h3>
+                <p className="mt-2 flex-1 text-sm leading-6 text-slate-600">{post.desc}</p>
+                <Link href={post.href} className="mt-4 font-bold text-teal-700 hover:text-[#0b3556]">Padhein →</Link>
+              </article>
+            ))}
+          </div>
+          <div className="mt-8 text-center"><Link href="/blog" className="cc-btn cc-btn-secondary">All Blogs Dekhein</Link></div>
+        </div>
+      </section>
     </main>
+
   );
 }
