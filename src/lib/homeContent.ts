@@ -92,7 +92,7 @@ export const HERO_SLIDES: HeroSlide[] = [
   title: "Unlock the value of your property.",
   description:
     "Leverage your property to get high-value loans at competitive interest rates for personal or business needs.",
-  ctaLabel: "Check LAP options",
+  ctaLabel: "Check Loan Against Property options",
   ctaHref: "/loans/loan-against-property",
   image: lap,
   imageAlt: "Loan against property illustration",
@@ -164,10 +164,10 @@ export const IN_DEMAND_LOANS: InDemandCard[] = [
     imageAlt: "Personal loan form illustration",
   },
   {
-    title: "L.A.P",
+    title: "Loan Against Property",
     // title: "Loan Against Property",
     // subtitle: "Collateral-backed security",
-    subtitle: "Loan Against Property",
+    subtitle: "Unlock property value",
     href: "/loans/loan-against-property",
     applyHref: "/loans/loan-against-property/apply",
     image: inDemandEducationImage,
