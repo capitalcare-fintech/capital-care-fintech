@@ -8,6 +8,8 @@ export const metadata: Metadata = {
 };
 
 const posts = [
+  {"href": "/blog/credit-card-minimum-due-trap", "title": "Credit Card Minimum Due Ka Trap — Sirf Minimum Bharna Mehenga Kyun Padta Hai?", "desc": "Sirf minimum due bharne se interest aur CIBIL par kya asar padta hai, aur is trap se bahar kaise niklein."},
+  {"href": "/blog/home-insurance-kyun-zaroori", "title": "Home Insurance Kyun Zaroori Hai? Ghar Ke Saath Saaman Bhi Surakshit", "desc": "Aag, chori, baadh — home insurance kya cover karta hai, kitna cover chahiye aur claim me kya dhyaan dein."},
   {"href": "/blog/personal-loan-reject-kyun-hota-hai", "title": "Personal Loan Reject Kyun Hota Hai? Asli Wajah", "desc": "Salary achhi hone ke baad bhi personal loan reject ho jata hai. FOIR, CIBIL enquiry, job stability jaise asli karan aur reject ke baad kya karein — simple Hinglish me."},
   {"href": "/blog/home-loan-prepayment-kab-karein", "title": "Home Loan Prepayment Kab Karna Samajhdari Hai?", "desc": "Bonus ya extra paisa aaye to home loan prepay karein ya invest? EMI kam karein ya tenure? Numbers ke saath samjhein."},
   {"href": "/blog/business-loan-gst-documents", "title": "Business Loan Ke Liye GST Documents — Kya, Kyun Aur Kaise", "desc": "GST return business loan me kyun manga jata hai, GSTR-3B aur 1 me kya dikhta hai, aur mismatch se file kyun rukti hai."},
