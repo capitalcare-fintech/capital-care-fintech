@@ -1,6 +1,6 @@
 import { HeroSlider } from "@/components/home/HeroSlider";
 import { StatsSection } from "@/components/home/StatsSection";
-import { ProductCards, PalwalBanner, FaqTeaser, CtaBand } from "@/components/home/HomeRichSections";
+import { ProductCards, PalwalBanner, FaqTeaser, CtaBand, InsuranceSection } from "@/components/home/HomeRichSections";
 import { WhyChooseUs } from "@/components/home/WhyChooseUs";
 import { LoanDetailSection } from "@/components/home/LoanDetailSection";
 import { HowItWorks } from "@/components/home/HowItWorks";
@@ -20,6 +20,7 @@ export default function Home() {
       <InDemandLoans />
       <PalwalBanner />
       <LoanDetailSection />
+      <InsuranceSection />
       <HowItWorks />
       <FaqTeaser />
       <Reviews />
