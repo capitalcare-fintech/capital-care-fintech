@@ -29,7 +29,7 @@ export function Footer() {
                 className="flex w-fit items-center gap-2.5 text-slate-700 hover:text-slate-900"
               >
                 <FaPhone className="h-3.5 w-3.5" />
-                <span className="text-xs leading-none font-semibold sm:text-sm">
+                <span className="text-sm leading-none font-semibold">
                   +91-9205559500
                 </span>
               </a>
@@ -40,7 +40,7 @@ export function Footer() {
                 className="flex w-fit items-center gap-2.5 text-slate-700 hover:text-slate-900"
               >
                 <FaWhatsapp className="h-3.5 w-3.5" />
-                <span className="text-xs leading-none font-semibold sm:text-sm">
+                <span className="text-sm leading-none font-semibold">
                   +91-9205559500
                 </span>
               </a>
@@ -59,22 +59,22 @@ export function Footer() {
               <h4 className="text-sm font-semibold text-slate-900 sm:text-base">Follow Us On:</h4>
               <div className="mt-4 flex flex-wrap gap-3">
                 <a
-                  href="https://www.facebook.com/profile.php?id=61579520275708"
+                  href="https://www.facebook.com/p/Capital-Care-Fintech-61598216068195/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="Facebook"
-                  className="inline-flex h-8 w-8 items-center justify-center rounded-md bg-blue-600 text-white transition hover:brightness-110"
+                  aria-label="Capital Care Fintech on Facebook"
+                  className="inline-flex h-11 w-11 items-center justify-center rounded-md bg-blue-600 text-white transition hover:brightness-110"
                 >
-                  <FaFacebookF className="h-6 w-6" />
+                  <FaFacebookF className="h-5 w-5" />
                 </a>
                 <a
-                  href="https://www.instagram.com/digital_capitalcare_fintech/"
+                  href="https://www.instagram.com/capitalcarefintech/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="Instagram"
-                  className="inline-flex h-8 w-8 items-center justify-center rounded-md bg-linear-to-br from-yellow-400 via-pink-500 to-violet-600 text-white transition hover:brightness-110"
+                  aria-label="Capital Care Fintech on Instagram"
+                  className="inline-flex h-11 w-11 items-center justify-center rounded-md bg-linear-to-br from-yellow-400 via-pink-500 to-violet-600 text-white transition hover:brightness-110"
                 >
-                  <FaInstagram className="h-6 w-6" />
+                  <FaInstagram className="h-5 w-5" />
                 </a>
                 <a
                   href="https://x.com/care_capit25227"
