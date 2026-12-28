@@ -18,6 +18,10 @@ import educationImage from "@/assets/inDemand/education.png";
 import carImage from "@/assets/car-model.png";
 import EmiCalculatorSlider from "@/components/EmiCalculatorSlider";
 import { loanPartners } from "@/app/partners/partners";
+import { InDemandLoans } from "@/components/home/InDemandLoans";
+import { LoanDetailSection } from "@/components/home/LoanDetailSection";
+import { HowItWorks } from "@/components/home/HowItWorks";
+import { FaqTeaser, CtaBand } from "@/components/home/HomeRichSections";
 
 type Loan = {
   title: string;
@@ -126,6 +130,10 @@ export default function LoansHubPage() {
 
       <EmiCalculatorSlider />
 
+      {/* Homepage loan content */}
+      <InDemandLoans />
+      <LoanDetailSection />
+
       <section className="w-full px-4 py-14 md:px-6 md:py-16">
         <div className="mx-auto grid max-w-7xl gap-6 md:grid-cols-2">
           <div className="rounded-3xl border border-sky-100 bg-sky-50/60 p-6 md:p-8">
@@ -153,6 +161,8 @@ export default function LoansHubPage() {
           </div>
         </div>
       </section>
+
+      <HowItWorks />
 
       <section className="w-full bg-linear-to-b from-white to-sky-50/70 px-4 py-14 md:px-6 md:py-16">
         <div className="mx-auto max-w-7xl">
@@ -185,7 +195,7 @@ export default function LoansHubPage() {
         <div className="mx-auto max-w-7xl">
           <div className="mb-10 text-center">
             <p className="cc-eyebrow">Loan Blogs</p>
-            <h2 className="cc-h2 mt-2">Loan guides, <span className="text-teal-700">simple Hinglish me</span></h2>
+            <h2 className="cc-h2 mt-2">Loan guides, <span className="text-teal-700">explained simply</span></h2>
             <p className="cc-lead mx-auto mt-3 max-w-2xl">Apply karne se pehle eligibility, documents, rate aur charges samajh lein.</p>
           </div>
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
@@ -201,6 +211,9 @@ export default function LoansHubPage() {
           <div className="mt-8 text-center"><Link href="/blog" className="cc-btn cc-btn-secondary">All Blogs Dekhein</Link></div>
         </div>
       </section>
+
+      <FaqTeaser />
+      <CtaBand />
     </main>
 
   );
