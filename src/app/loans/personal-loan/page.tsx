@@ -6,6 +6,7 @@ import personalLoanHeroImage from "@/assets/loans/pl-1.png";
 import personalLoanApplyImage from "@/assets/loans/pl-3.png";
 import personalLoanChargesImage from "@/assets/loans/pl-2.png";
 import { useAuth } from "@/lib/useAuth";
+import LoanRateNote from "@/components/LoanRateNote";
 import { TrustedCustomersStats } from "../../../components/loan/TrustedCustomersStats";
 
 const featureCards = [
@@ -318,6 +319,7 @@ export default function PersonalLoanPage() {
           <TrustedCustomersStats />
         </section>
       </div>
-    </main>
+            <LoanRateNote label="Personal Loan" rate="9.99%" />
+      </main>
   );
 }
