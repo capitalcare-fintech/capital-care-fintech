@@ -22,7 +22,7 @@ export type NavItem =
   }
   | {
     label: string;
-    href?: undefined;
+    href: string;
     newTab?: undefined;
     items: { label: string; href: string; rate?: string }[];
   };
@@ -30,6 +30,7 @@ export type NavItem =
 export const NAV_ITEMS: NavItem[] = [
   {
     label: "Loans",
+    href: "/loans",
     items: [
       { label: "Personal Loan", href: "/loans/personal-loan", rate: "9.99% onwards*" },
       { label: "Home Loan", href: "/loans/home-loan", rate: "8.35% onwards*" },
@@ -43,6 +44,7 @@ export const NAV_ITEMS: NavItem[] = [
   },
   {
     label: "Insurance",
+    href: "/insurance",
     items: [
       { label: "Health Insurance", href: "/insurance/health-insurance" },
       { label: "Life Insurance", href: "/insurance/life-insurance" },
