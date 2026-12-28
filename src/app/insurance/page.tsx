@@ -13,6 +13,7 @@ import lifeInsurance from "@/assets/life-insurance/lifeInsurance6.png";
 import motorInsurance from "@/assets/motor-insurance/motorInsurance4.jpg";
 import heroInsuranceImage from "@/assets/heroSlide/insurance-image.png";
 import { insurancePartners } from "@/app/partners/partners";
+import { InsuranceSection, FaqTeaser, CtaBand } from "@/components/home/HomeRichSections";
 
 type Plan = {
   title: string;
@@ -151,6 +152,9 @@ export default function InsuranceHubPage() {
         </div>
       </section>
 
+      {/* Homepage insurance content: health guide (cards above already mirror homepage) */}
+      <InsuranceSection showCards={false} />
+
       <section className="w-full px-4 py-14 md:px-6 md:py-16">
         <div className="mx-auto grid max-w-7xl gap-6 md:grid-cols-2">
           <div className="rounded-3xl border border-sky-100 bg-sky-50/60 p-6 md:p-8">
@@ -215,7 +219,7 @@ export default function InsuranceHubPage() {
         <div className="mx-auto max-w-7xl">
           <div className="mb-10 text-center">
             <p className="cc-eyebrow">Insurance Blogs</p>
-            <h2 className="cc-h2 mt-2">Insurance guides, <span className="text-teal-700">simple Hinglish me</span></h2>
+            <h2 className="cc-h2 mt-2">Insurance guides, <span className="text-teal-700">explained simply</span></h2>
             <p className="cc-lead mx-auto mt-3 max-w-2xl">Policy lene se pehle claim, cover aur NCB jaise zaroori points samajh lein.</p>
           </div>
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -229,12 +233,15 @@ export default function InsuranceHubPage() {
             ))}
             <article className="flex flex-col justify-center rounded-3xl bg-linear-to-br from-[#0b3556] to-teal-700 p-6 text-white shadow-sm">
               <h3 className="text-lg font-bold">Saare loan &amp; insurance blogs</h3>
-              <p className="mt-2 flex-1 text-sm leading-6 text-sky-100">Har topic par simple Hinglish guide — PAN India.</p>
+              <p className="mt-2 flex-1 text-sm leading-6 text-sky-100">Simple guides on every topic — PAN India.</p>
               <Link href="/blog" className="cc-btn cc-btn-light mt-4 w-fit">All Blogs Dekhein</Link>
             </article>
           </div>
         </div>
       </section>
+
+      <FaqTeaser />
+      <CtaBand />
     </main>
 
   );
