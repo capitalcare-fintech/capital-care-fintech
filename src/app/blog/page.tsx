@@ -14,7 +14,7 @@ const posts = [
   {"href": "/blog/home-loan-vs-rent", "title": "Home Loan Ya Rent — Kya Better Hai?", "desc": "Ghar kharidna ya rent par rehna? EMI vs rent, down payment aur long-term fayda simple Hinglish me samjhein."},
   {"href": "/blog/balance-transfer-se-emi-kam", "title": "Balance Transfer Se EMI Kam Kaise Karein?", "desc": "Home/personal loan balance transfer se EMI aur interest kaise kam hota hai, kab fayda hai aur kya charges lagte hain."},
   {"href": "/blog/business-loan-documents", "title": "Business Loan Documents — Kya-Kya Lagega?", "desc": "Business loan ke liye documents checklist: ITR, GST, bank statement aur business proof, simple Hinglish guide."},
-  {"href": "/blog/loan-against-property-guide", "title": "Loan Against Property — Kab Lena Chahiye?", "desc": "Loan Against Property (LAP) kya hai, kitna amount mil sakta hai, rate aur risks simple Hinglish me."},
+  {"href": "/blog/loan-against-property-guide", "title": "Loan Against Property — Kab Lena Chahiye?", "desc": "Loan Against Property kya hai, kitna amount mil sakta hai, rate aur risks simple Hinglish me."},
   {"href": "/blog/education-loan-process", "title": "Education Loan Process Step By Step", "desc": "Education loan ka poora process: admission letter, documents, co-applicant aur disbursement simple Hinglish me."},
   {"href": "/blog/health-insurance-kyun-zaroori", "title": "Health Insurance Kyun Zaroori Hai?", "desc": "Health insurance kyun lena chahiye, kitna cover chahiye aur policy lete waqt kya dekhein — simple Hinglish guide."},
   {"href": "/blog/emi-calculator-loan-se-pehle-check", "title": "EMI Calculator — Loan Lene Se Pehle Kya Check Karein?", "desc": "Loan lene se pehle EMI, total interest aur affordability kaise check karein, simple Hinglish guide."},
