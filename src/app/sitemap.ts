@@ -13,6 +13,7 @@ const IMPORTANT_ROUTES = [
   "/terms-and-conditions",
   "/disclaimer",
 
+  "/loans",
   "/loans/personal-loan",
   "/loans/business-loan",
   "/loans/loan-against-property",
@@ -20,6 +21,7 @@ const IMPORTANT_ROUTES = [
   "/loans/new-car-loan",
   "/loans/used-car-loan",
 
+  "/insurance",
   "/insurance/health-insurance",
   "/insurance/life-insurance",
   "/insurance/motor-insurance",
