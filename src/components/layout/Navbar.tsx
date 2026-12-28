@@ -237,7 +237,7 @@ export function Navbar() {
                 {open ? (
                   <div
                     role="menu"
-                    className="absolute left-0 mt-2 w-60 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xl shadow-sky-500/10 dark:border-slate-700 dark:bg-slate-900"
+                    className="absolute left-0 mt-2 w-72 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xl shadow-sky-500/10 dark:border-slate-700 dark:bg-slate-900"
                   >
                     <div className="p-2">
                       {item.items.map((sub) => (
@@ -246,11 +246,13 @@ export function Navbar() {
                           href={sub.href}
                           role="menuitem"
                           onClick={() => setOpenLabel(null)}
-                          className="block rounded-xl px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-slate-800 dark:hover:text-white"
+                          className="flex items-center justify-between gap-3 rounded-xl px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-slate-800 dark:hover:text-white"
                         >
-                          {sub.label}
+                          <span>{sub.label}</span>
+                          {sub.rate ? <span className="shrink-0 rounded-full bg-teal-50 px-2 py-0.5 text-xs font-bold text-teal-700 dark:bg-teal-950 dark:text-teal-300">{sub.rate}</span> : null}
                         </Link>
                       ))}
+                      {item.label === "Loans" ? <p className="px-3 pb-1 pt-2 text-[11px] leading-4 text-slate-500">*Rates indicative, subject to bank/NBFC approval and profile.</p> : null}
                     </div>
                   </div>
                 ) : null}
@@ -357,9 +359,10 @@ export function Navbar() {
                           key={sub.label}
                           href={sub.href}
                           onClick={() => setMobileOpen(false)}
-                          className="rounded-xl px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-slate-800 dark:hover:text-white"
+                          className="flex items-center justify-between gap-3 rounded-xl px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-slate-800 dark:hover:text-white"
                         >
-                          {sub.label}
+                          <span>{sub.label}</span>
+                          {sub.rate ? <span className="shrink-0 rounded-full bg-teal-50 px-2 py-0.5 text-xs font-bold text-teal-700">{sub.rate}</span> : null}
                         </Link>
                       ))}
                     </div>
