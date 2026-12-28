@@ -199,7 +199,7 @@ export function InsuranceSection() {
     { title: "Health Insurance", desc: "Family floater, individual, senior citizen and top-up plans with cashless hospital options, waiting-period guidance and claim help.", href: "/insurance/health-insurance" },
     { title: "Life Insurance", desc: "Term, savings, ULIP, child and pension plans to protect family income and liabilities, with nominee claim support.", href: "/insurance/life-insurance" },
     { title: "Motor Insurance", desc: "Comprehensive and third-party car/bike cover, zero-depreciation and roadside add-ons, renewal and claim assistance.", href: "/insurance/motor-insurance" },
-    { title: "Travel Insurance", desc: "Overseas medical, trip cancellation and baggage cover — including Schengen visa-compliant plans. Ask us before you travel.", href: "/contact-us" },
+    { title: "Travel Insurance", desc: "Overseas medical, trip cancellation and baggage cover — including Schengen visa-compliant plans. Ask us before you travel.", href: "/insurance/travel-insurance" },
   ];
   return (
     <section className="w-full bg-linear-to-b from-teal-50/60 via-white to-sky-50/70 px-4 py-14 md:px-6 md:py-16">
