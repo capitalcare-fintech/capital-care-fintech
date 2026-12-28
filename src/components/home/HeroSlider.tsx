@@ -250,7 +250,7 @@ export function HeroSlider({
                 <div className="flex flex-wrap items-center gap-3 pt-1">
                   <Link
                     href={active.ctaHref}
-                    className="rounded-full bg-sky-700 px-6 py-3 text-sm font-semibold text-white shadow-md shadow-sky-200 transition hover:brightness-110"
+                    className="cc-btn cc-btn-primary"
                   >
                     {active.ctaLabel}
                   </Link>
@@ -288,6 +288,7 @@ export function HeroSlider({
                   alt={active.imageAlt}
                   fill
                   sizes="(max-width: 768px) 100vw, 40vw"
+                  quality={80}
                   style={{ objectFit: "cover", objectPosition: "center" }}
                   priority
                 />

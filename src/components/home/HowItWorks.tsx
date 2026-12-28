@@ -31,7 +31,7 @@ const STEPS = [
 
 export function HowItWorks() {
   return (
-    <section className="w-full px-4 pt-14 md:px-6">
+    <section className="w-full bg-linear-to-b from-teal-50/60 to-white px-4 py-14 md:px-6 md:py-16"><div className="mx-auto max-w-7xl">
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -39,11 +39,11 @@ export function HowItWorks() {
         transition={{ duration: 0.45, ease: easeOut }}
         className="mb-10 text-center"
       >
-        <p className="text-sm font-semibold uppercase tracking-widest text-sky-600">Simple process</p>
-        <h2 className="mt-1 text-[28px] leading-tight font-bold tracking-tight text-slate-900 md:text-[34px]">
+        <p className="cc-eyebrow">Simple process</p>
+        <h2 className="cc-h2 mt-2">
           Loan Provision Walkthrough
         </h2>
-        <p className="mx-auto mt-2 max-w-xl text-base text-slate-600">
+        <p className="cc-lead mx-auto mt-3 max-w-xl">
           How it Works — from application to disbursal in 3 easy steps
         </p>
       </motion.div>
@@ -73,6 +73,6 @@ export function HowItWorks() {
           </motion.div>
         ))}
       </div>
-    </section>
+    </div></section>
   );
 }

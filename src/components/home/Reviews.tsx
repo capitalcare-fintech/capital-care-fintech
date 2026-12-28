@@ -40,12 +40,12 @@ export function Reviews() {
     <section className="relative w-full">
       <div className="mt-20 border-t border-slate-200" />
 
-      <div className="mx-auto w-full max-w-7xl px-4 py-8 md:px-6">
+      <div className="mx-auto w-full max-w-7xl px-4 py-14 md:px-6 md:py-16">
         <div className="mb-12 text-center">
-          <h2 className="text-3xl font-bold tracking-tight text-slate-900 md:text-5xl lg:text-6xl">
+          <h2 className="cc-h2">
             Customer Reviews
           </h2>
-          <p className="mt-4 text-base text-slate-600">
+          <p className="cc-lead mt-4">
             <span className="font-semibold text-slate-900">5.0</span>{" "}
             <span className="text-yellow-400" aria-hidden="true">
               ★★★★★
@@ -96,7 +96,7 @@ export function Reviews() {
             href="https://g.page/r/CVMJdorjuHQkEAI/review"
             target="_blank"
             rel="noopener noreferrer"
-            className="rounded-md px-5 py-2 text-sm font-semibold text-white transition-all duration-300 hover:scale-105 hover:shadow-md hover:shadow-blue-500/40"
+            className="cc-btn cc-btn-primary transition-all duration-300 hover:scale-105"
             style={{
               background:
                 "linear-gradient(to right, rgb(37, 99, 235), rgb(34, 211, 238))",
