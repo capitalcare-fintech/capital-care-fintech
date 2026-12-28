@@ -41,7 +41,7 @@ export function Footer() {
               >
                 <FaWhatsapp className="h-3.5 w-3.5" />
                 <span className="text-sm leading-none font-semibold">
-                  +91-9205559500
+                  Chat on WhatsApp
                 </span>
               </a>
               <a
