@@ -720,7 +720,7 @@ export default function LoanAgainstPropertyApplyPage() {
 
               <div>
                 <h2 className="text-xl font-bold text-gray-900 md:text-2xl">Request Submitted!</h2>
-                <p className="mt-2 text-sm text-gray-600">Your LAP request has been submitted successfully.</p>
+                <p className="mt-2 text-sm text-gray-600">Your Loan Against Property request has been submitted successfully.</p>
                 {applicationId && (
                   <p className="mt-1 text-xs text-gray-500">Application ID: {applicationId}</p>
                 )}

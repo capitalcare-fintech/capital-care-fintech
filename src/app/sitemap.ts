@@ -13,6 +13,7 @@ const IMPORTANT_ROUTES = [
   "/terms-and-conditions",
   "/disclaimer",
 
+  "/loans",
   "/loans/personal-loan",
   "/loans/business-loan",
   "/loans/loan-against-property",
@@ -20,9 +21,11 @@ const IMPORTANT_ROUTES = [
   "/loans/new-car-loan",
   "/loans/used-car-loan",
 
+  "/insurance",
   "/insurance/health-insurance",
   "/insurance/life-insurance",
   "/insurance/motor-insurance",
+  "/insurance/travel-insurance",
 
   "/personal-loan-in-faridabad",
   "/home-loan-in-faridabad",
@@ -40,6 +43,16 @@ const IMPORTANT_ROUTES = [
   "/blog/education-loan-process",
   "/blog/health-insurance-kyun-zaroori",
   "/blog/emi-calculator-loan-se-pehle-check",
+  "/blog/personal-loan-reject-kyun-hota-hai",
+  "/blog/home-loan-prepayment-kab-karein",
+  "/blog/business-loan-gst-documents",
+  "/blog/loan-against-property-risks",
+  "/blog/education-loan-moratorium-period",
+  "/blog/balance-transfer-hidden-charges",
+  "/blog/health-insurance-claim-reject-kyun",
+  "/blog/term-insurance-kitna-cover-chahiye",
+  "/blog/motor-insurance-ncb-fayda",
+  "/blog/travel-insurance-kyun-zaroori",
 ] as const;
 
 export default function sitemap(): MetadataRoute.Sitemap {

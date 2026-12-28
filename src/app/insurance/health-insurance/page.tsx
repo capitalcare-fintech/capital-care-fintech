@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useAuth } from "@/lib/useAuth";
+import InsuranceDetails from "@/components/insurance/InsuranceDetails";
 import {
   hdfcErgoLogo,
   iciciLombardLogo,
@@ -351,6 +352,7 @@ export default function HealthInsurancePage() {
           ))}
         </div>
       </section>
+          <InsuranceDetails variant="health" />
     </main>
   );
 }

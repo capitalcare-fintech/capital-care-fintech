@@ -215,42 +215,56 @@ export function Navbar() {
                   closeTimerRef.current = setTimeout(() => setOpenLabel(null), 150);
                 }}
               >
-                <button
-                  type="button"
-                  className={`inline-flex cursor-pointer items-center gap-1.5 rounded-full px-4 py-2  hover:bg-slate-100 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-slate-800 dark:hover:text-white ${pathname.startsWith(`/${item.label.toLowerCase()}`) ? "text-sky-700 font-semibold" : "text-sm font-medium text-slate-700"}`}
-                  aria-haspopup="menu"
-                  aria-expanded={open}
-                  onFocus={() => setOpenLabel(item.label)}
-                  onClick={() =>
-                    setOpenLabel((prev) => (prev === item.label ? null : item.label))}
-                  
-                >
-                  {item.label}
-                  <IconChevronDown
-                    className={[
-                      "h-4 w-4 transition-transform",
-                      open ? "rotate-180 text-slate-900 dark:text-white" : "text-slate-500",
-                    ].join(" ")}
-                  />
-                </button>
+                <div className={`inline-flex items-center rounded-full hover:bg-slate-100 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-slate-800 dark:hover:text-white ${pathname.startsWith(item.href) ? "text-sky-700 font-semibold" : "text-sm font-medium text-slate-700"}`}>
+                  <Link href={item.href} onClick={() => setOpenLabel(null)} className="py-2 pl-4 pr-1">
+                    {item.label}
+                  </Link>
+                  <button
+                    type="button"
+                    aria-label={`Show ${item.label} options`}
+                    aria-haspopup="menu"
+                    aria-expanded={open}
+                    onFocus={() => setOpenLabel(item.label)}
+                    onClick={() =>
+                      setOpenLabel((prev) => (prev === item.label ? null : item.label))}
+                    className="cursor-pointer py-2 pl-0.5 pr-3"
+                  >
+                    <IconChevronDown
+                      className={[
+                        "h-4 w-4 transition-transform",
+                        open ? "rotate-180 text-slate-900 dark:text-white" : "text-slate-500",
+                      ].join(" ")}
+                    />
+                  </button>
+                </div>
 
                 {open ? (
                   <div
                     role="menu"
-                    className="absolute left-0 mt-2 w-60 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xl shadow-sky-500/10 dark:border-slate-700 dark:bg-slate-900"
+                    className="absolute left-0 mt-2 w-72 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xl shadow-sky-500/10 dark:border-slate-700 dark:bg-slate-900"
                   >
                     <div className="p-2">
+                      <Link
+                        href={item.href}
+                        role="menuitem"
+                        onClick={() => setOpenLabel(null)}
+                        className="flex items-center justify-between gap-3 rounded-xl bg-teal-50 px-3 py-2 text-sm font-bold text-teal-800 hover:bg-teal-100 dark:bg-teal-950 dark:text-teal-200"
+                      >
+                        <span>All {item.label}</span>
+                      </Link>
                       {item.items.map((sub) => (
                         <Link
                           key={sub.label}
                           href={sub.href}
                           role="menuitem"
                           onClick={() => setOpenLabel(null)}
-                          className="block rounded-xl px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-slate-800 dark:hover:text-white"
+                          className="flex items-center justify-between gap-3 rounded-xl px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-slate-800 dark:hover:text-white"
                         >
-                          {sub.label}
+                          <span>{sub.label}</span>
+                          {sub.rate ? <span className="shrink-0 rounded-full bg-teal-50 px-2 py-0.5 text-xs font-bold text-teal-700 dark:bg-teal-950 dark:text-teal-300">{sub.rate}</span> : null}
                         </Link>
                       ))}
+                      {item.label === "Loans" ? <p className="px-3 pb-1 pt-2 text-[11px] leading-4 text-slate-500">*Rates indicative, subject to bank/NBFC approval and profile.</p> : null}
                     </div>
                   </div>
                 ) : null}
@@ -352,14 +366,22 @@ export function Navbar() {
                       <IconChevronDown className="h-4 w-4 text-slate-500 transition-transform group-open:rotate-180" />
                     </summary>
                     <div className="grid gap-1 px-2 pb-2">
+                      <Link
+                        href={item.href}
+                        onClick={() => setMobileOpen(false)}
+                        className="flex items-center justify-between gap-3 rounded-xl bg-teal-50 px-3 py-2 text-sm font-bold text-teal-800 hover:bg-teal-100 dark:bg-teal-950 dark:text-teal-200"
+                      >
+                        <span>All {item.label}</span>
+                      </Link>
                       {item.items.map((sub) => (
                         <Link
                           key={sub.label}
                           href={sub.href}
                           onClick={() => setMobileOpen(false)}
-                          className="rounded-xl px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-slate-800 dark:hover:text-white"
+                          className="flex items-center justify-between gap-3 rounded-xl px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-slate-800 dark:hover:text-white"
                         >
-                          {sub.label}
+                          <span>{sub.label}</span>
+                          {sub.rate ? <span className="shrink-0 rounded-full bg-teal-50 px-2 py-0.5 text-xs font-bold text-teal-700">{sub.rate}</span> : null}
                         </Link>
                       ))}
                     </div>

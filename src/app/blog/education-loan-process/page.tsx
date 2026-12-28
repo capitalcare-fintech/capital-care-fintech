@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import LoanRateNote from "@/components/LoanRateNote";
 import Link from "next/link";
 
 export const metadata: Metadata = {
@@ -27,6 +28,7 @@ export default function Page() {
       <p className="mt-1">Aam taur par course khatam hone ke kuch mahine baad, lender ke rules par depend karta hai.</p>
       <p className="mt-8">Capital Care Fintech PAN India service deta hai. Apni zaroorat ke hisaab se sahi option samajhne ke liye dekhein: <Link className="underline" href="/loans/personal-loan">Personal Loan</Link> · <Link className="underline" href="/contact-us">Contact</Link>. Final approval aur rate bank/NBFC ke rules par depend karte hain — koi guaranteed approval ka dawa nahi kiya jata.</p>
       <a className="mt-6 inline-block rounded bg-emerald-600 px-5 py-3 font-semibold text-white" href="https://wa.me/919205559500">WhatsApp: 92055 59500</a>
+    <LoanRateNote label="Education Loan" rate="9% approx." />
     </main>
   );
 }

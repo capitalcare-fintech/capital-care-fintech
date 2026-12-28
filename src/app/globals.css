@@ -26,6 +26,8 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
   transition:
     background-color 0.35s ease,
     color 0.35s ease;
@@ -67,3 +69,18 @@ body {
   background: #0f2f66;
   box-shadow: 0 3px 10px rgba(15, 23, 42, 0.18);
 }
+
+/* Phase A homepage polish: shared type + button system (brand navy/teal) */
+.cc-eyebrow{font-size:.75rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#0f766e}
+.cc-h2{font-size:1.75rem;line-height:1.2;font-weight:800;letter-spacing:-.02em;color:#0f172a}
+@media(min-width:768px){.cc-h2{font-size:2.25rem}}
+.cc-lead{font-size:1rem;line-height:1.75;color:#475569}
+.cc-btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:2.75rem;border-radius:9999px;padding:.75rem 1.5rem;font-size:.875rem;font-weight:700;line-height:1;transition:filter .2s,background-color .2s,border-color .2s}
+.cc-btn-primary{background:linear-gradient(90deg,#0b3556,#0f766e);color:#fff;box-shadow:0 6px 16px rgba(11,53,86,.18)}
+.cc-btn-primary:hover{filter:brightness(1.12)}
+.cc-btn-secondary{border:1px solid #cbd5e1;background:#fff;color:#334155}
+.cc-btn-secondary:hover{border-color:#0f766e;color:#0b3556}
+.cc-btn-light{background:#fff;color:#0b3556}
+.cc-btn-light:hover{filter:brightness(.96)}
+.cc-btn-outline-light{border:1px solid rgba(255,255,255,.6);color:#fff}
+.cc-btn-outline-light:hover{background:rgba(255,255,255,.12)}

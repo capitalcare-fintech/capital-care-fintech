@@ -58,7 +58,7 @@ const LOANS: LoanDetail[] = [
 
 export function LoanDetailSection() {
   return (
-    <section className="w-full px-4 pt-14 md:px-6">
+    <section className="w-full bg-linear-to-b from-sky-50/60 to-white px-4 py-14 md:px-6 md:py-16">
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -66,8 +66,8 @@ export function LoanDetailSection() {
         transition={{ duration: 0.45, ease: easeOut }}
         className="mb-10 text-center"
       >
-        <p className="text-xs font-semibold uppercase tracking-widest text-sky-600">Explore products</p>
-        <h2 className="mt-1 text-2xl font-bold tracking-tight text-slate-900 md:text-3xl">
+        <p className="cc-eyebrow">Explore products</p>
+        <h2 className="cc-h2 mt-2">
           Find the right loan for you
         </h2>
       </motion.div>
@@ -88,10 +88,10 @@ export function LoanDetailSection() {
                 <div className={`mb-2 h-1 w-10 rounded-full ${accent}`} />
                 <h3 className="text-xl font-bold text-slate-900 md:text-2xl">{title}</h3>
               </div>
-              <p className="text-sm leading-7 text-slate-500">{description}</p>
+              <p className="text-base leading-7 text-slate-600">{description}</p>
               <ul className="grid grid-cols-2 gap-2">
                 {features.map((f) => (
-                  <li key={f} className="flex items-center gap-2 text-xs font-medium text-slate-600">
+                  <li key={f} className="flex items-center gap-2 text-sm font-medium text-slate-600">
                     <span className={`h-1.5 w-1.5 shrink-0 rounded-full ${accent}`} />
                     {f}
                   </li>
@@ -99,7 +99,7 @@ export function LoanDetailSection() {
               </ul>
               <Link
                 href={href}
-                className="inline-flex w-fit items-center rounded-xl bg-sky-700 px-5 py-2.5 text-sm font-semibold text-white transition hover:brightness-110"
+                className="cc-btn cc-btn-primary w-fit"
               >
                 Apply Now →
               </Link>
@@ -111,6 +111,7 @@ export function LoanDetailSection() {
                 alt={imageAlt}
                 fill
                 className="object-cover"
+                quality={75}
                 sizes="(max-width: 768px) 100vw, 50vw"
               />
             </div>

@@ -59,7 +59,7 @@ const FEATURES = [
 
 export function WhyChooseUs() {
     return (
-        <section className="w-full px-4 pt-14 md:px-6">
+        <section className="w-full bg-linear-to-b from-white to-sky-50/60 px-4 py-14 md:px-6 md:py-16"><div className="mx-auto max-w-7xl">
             {/* Heading */}
             <motion.div
                 initial={{ opacity: 0, y: 20 }}
@@ -68,14 +68,14 @@ export function WhyChooseUs() {
                 transition={{ duration: 0.45, ease: easeOut }}
                 className="mb-10 text-center"
             >
-                <p className="text-xs font-semibold uppercase tracking-widest text-sky-600">Our advantages</p>
-                <h2 className="mt-2 text-2xl font-bold tracking-tight text-slate-900 md:text-3xl">
+                <p className="cc-eyebrow">Our advantages</p>
+                <h2 className="cc-h2 mt-2">
                     Why Choose{" "}
                     <span className="text-sky-700">
                         Capital Care Fintech
                     </span>
                 </h2>
-                <p className="mx-auto mt-3 max-w-lg text-sm text-slate-500">
+                <p className="cc-lead mx-auto mt-3 max-w-2xl">
                     Get quick loan disbursal, no hidden charges, trusted financial experts, and a simple online application process in one seamless experience.
                 </p>
             </motion.div>
@@ -99,12 +99,12 @@ export function WhyChooseUs() {
 
                         {/* Text */}
                         <div>
-                            <p className="mb-1 font-semibold text-slate-800">{title}</p>
-                            <p className="text-xs leading-5 text-slate-500">{desc}</p>
+                            <p className="mb-1 text-base font-bold text-slate-800">{title}</p>
+                            <p className="text-sm leading-6 text-slate-600">{desc}</p>
                         </div>
                     </motion.div>
                 ))}
             </div>
-        </section>
+        </div></section>
     );
 }

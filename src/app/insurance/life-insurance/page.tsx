@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useAuth } from "@/lib/useAuth";
+import InsuranceDetails from "@/components/insurance/InsuranceDetails";
 import {
     lifeInsurance1,
     lifeInsurance2,
@@ -340,6 +341,7 @@ export default function LifeInsurancePage() {
                     ))}
                 </div>
             </section>
-        </main>
+              <InsuranceDetails variant="life" />
+    </main>
     );
 }

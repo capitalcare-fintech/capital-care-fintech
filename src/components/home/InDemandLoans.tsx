@@ -32,13 +32,13 @@ export function InDemandLoans() {
   const router = useRouter();
 
   return (
-    <section id="in-demand-loans" className="w-full px-4 pt-14 md:px-6">
+    <section id="in-demand-loans" className="w-full px-4 py-14 md:px-6 md:py-16">
       <div className="flex items-end justify-between gap-4">
         <div>
-          <div className="text-sm font-semibold uppercase tracking-widest text-sky-700">
+          <div className="cc-eyebrow">
             In-demand loans
           </div>
-          <h2 className="mt-2 text-[28px] leading-tight font-semibold tracking-tight text-slate-900 md:text-[34px]">
+          <h2 className="cc-h2 mt-2">
             Popular picks right now
           </h2>
         </div>
@@ -72,6 +72,7 @@ export function InDemandLoans() {
                     alt={card.imageAlt}
                     fill
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                    quality={75}
                     className="object-contain transition duration-300 group-hover:scale-105"
                   />
                 </div>
@@ -84,7 +85,7 @@ export function InDemandLoans() {
                     href={card.applyHref}
                     onClick={(event) => event.stopPropagation()}
                     className={[
-                      "relative z-20 rounded-full border bg-white px-3 py-1.5 text-xs font-semibold whitespace-nowrap",
+                      "relative z-20 inline-flex min-h-9 items-center rounded-full border bg-white px-4 py-2 text-xs font-bold whitespace-nowrap",
                       tone.chip,
                     ].join(" ")}
                   >

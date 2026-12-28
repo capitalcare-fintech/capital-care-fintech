@@ -6,6 +6,7 @@ import businessLoanHeroImage from "@/assets/loans/bl-1.png";
 import businessLoanApplyImage from "@/assets/loans/bl-3.png";
 import businessLoanChargesImage from "@/assets/loans/bl-2.png";
 import { useAuth } from "@/lib/useAuth";
+import LoanRateNote from "@/components/LoanRateNote";
 import { TrustedCustomersStats } from "../../../components/loan/TrustedCustomersStats";
 
 const featureCards = [
@@ -316,6 +317,7 @@ export default function BusinessLoanPage() {
           <TrustedCustomersStats />
         </section>
       </div>
-    </main>
+            <LoanRateNote label="Business Loan" rate="12%" />
+      </main>
   );
 }
