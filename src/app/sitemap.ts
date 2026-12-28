@@ -23,6 +23,7 @@ const IMPORTANT_ROUTES = [
   "/insurance/health-insurance",
   "/insurance/life-insurance",
   "/insurance/motor-insurance",
+  "/insurance/travel-insurance",
 
   "/personal-loan-in-faridabad",
   "/home-loan-in-faridabad",
