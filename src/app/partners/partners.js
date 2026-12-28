@@ -142,7 +142,6 @@ const werizePartner = {
 };
 
 export const loanPartners = [
-  adityaBirlaPartner,
   heroFinCorpPartner,
   iciciBankPartner,
   idfcFirstBankPartner,
@@ -155,6 +154,7 @@ export const loanPartners = [
   incredPartner,
   ujjvanBankPartner,
   werizePartner,
+  tataCapitalPartner,
 ];
 
 export const insurancePartners = [
@@ -167,15 +167,12 @@ export const insurancePartners = [
   magmaInsurance,
   orientalInsurance,
   nivaBupa,
-  tataCapitalPartner,
+  adityaBirlaPartner,
 ];
 
 export const partners = [...loanPartners, ...insurancePartners];
 
-const hp = [
-  ...loanPartners.slice(0, 4),
-  ...insurancePartners.slice(0, 4),
-];
-
-// export const homePartners = partners.slice(0, 8);
-export const homePartners = hp;
+export const homeLoanPartners = loanPartners;
+export const homeInsurancePartners = insurancePartners;
+// Backwards-compatible export (homepage now renders the two split lists above).
+export const homePartners = loanPartners;

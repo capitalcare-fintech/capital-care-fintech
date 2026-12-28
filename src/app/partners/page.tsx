@@ -38,14 +38,17 @@ export default function PartnersPage() {
 				<div className="mb-10 text-center">
 					<h1 className="text-3xl font-bold tracking-tight text-slate-900 md:text-4xl">Our Partners</h1>
 					<p className="mt-2 text-sm text-slate-600 md:text-base">
-						Trusted financial institutions and insurance providers we work with.
+						Trusted banks and NBFCs for loans, and insurance companies for health, life, motor and travel cover.
 					</p>
 				</div>
 
 				<div className="space-y-12">
-					<div>
+					<div id="loan-partners" className="scroll-mt-28">
 						<div className="mb-5 flex items-center justify-between gap-3">
-							<h2 className="text-2xl font-semibold text-slate-900">Loan Partners</h2>
+							<div>
+								<h2 className="text-2xl font-semibold text-slate-900">Loan Partners</h2>
+								<p className="mt-1 text-sm text-slate-600">Banks and NBFCs for personal, home, business, car and Loan Against Property options.</p>
+							</div>
 							<span className="rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-700 md:text-sm">
 								{loanPartners.length} Partners
 							</span>
@@ -53,9 +56,12 @@ export default function PartnersPage() {
 						<PartnerGrid items={loanPartners} />
 					</div>
 
-					<div>
+					<div id="insurance-partners" className="scroll-mt-28">
 						<div className="mb-5 flex items-center justify-between gap-3">
-							<h2 className="text-2xl font-semibold text-slate-900">Insurance Partners</h2>
+							<div>
+								<h2 className="text-2xl font-semibold text-slate-900">Insurance Partners</h2>
+								<p className="mt-1 text-sm text-slate-600">Insurance companies for health, life, motor and travel protection.</p>
+							</div>
 							<span className="rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-700 md:text-sm">
 								{insurancePartners.length} Partners
 							</span>
