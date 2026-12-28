@@ -24,17 +24,19 @@ export type NavItem =
     label: string;
     href?: undefined;
     newTab?: undefined;
-    items: { label: string; href: string }[];
+    items: { label: string; href: string; rate?: string }[];
   };
 
 export const NAV_ITEMS: NavItem[] = [
   {
     label: "Loans",
     items: [
-      { label: "Personal Loan", href: "/loans/personal-loan" },
-      { label: "Business Loan", href: "/loans/business-loan" },
-      { label: "loan-against-property", href: "/loans/loan-against-property" },
-      { label: "Home Loan", href: "/loans/home-loan" },
+      { label: "Personal Loan", href: "/loans/personal-loan", rate: "9.99% onwards*" },
+      { label: "Home Loan", href: "/loans/home-loan", rate: "8.35% onwards*" },
+      { label: "Business Loan", href: "/loans/business-loan", rate: "12% onwards*" },
+      { label: "Loan Against Property", href: "/loans/loan-against-property", rate: "8.95% onwards*" },
+      { label: "Education Loan", href: "/blog/education-loan-process", rate: "~9% onwards*" },
+      { label: "Balance Transfer", href: "/blog/balance-transfer-se-emi-kam", rate: "8.35% onwards*" },
       { label: "New Car Loan", href: "/loans/new-car-loan" },
       { label: "Used Car Loan", href: "/loans/used-car-loan" },
     ],
@@ -45,11 +47,12 @@ export const NAV_ITEMS: NavItem[] = [
       { label: "Health Insurance", href: "/insurance/health-insurance" },
       { label: "Life Insurance", href: "/insurance/life-insurance" },
       { label: "Motor Insurance", href: "/insurance/motor-insurance" },
+      { label: "Travel Insurance", href: "/insurance/travel-insurance" },
     ],
   },
-  // { label: "Credit-Score", href: "/credit-score" },
-  { label: "Blog", href: "/blog" },  { label: "Contact-Us", href: "/contact-us" },
+  { label: "Blog", href: "/blog" },
   { label: "About-us", href: "/about-us" },
+  { label: "Contact-Us", href: "/contact-us" },
   { label: "Become Our Partner", href: "/partner-login", newTab: true },
 ];
 
