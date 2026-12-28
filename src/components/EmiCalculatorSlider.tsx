@@ -190,15 +190,15 @@ export function EmiCalculatorSlider() {
   };
 
   return (
-    <section className="rounded-[28px] bg-[#eef3fb] px-5 py-5 shadow-[0_10px_30px_rgba(15,23,42,0.04)] md:px-8 md:py-8">
+    <section className="mx-4 my-14 rounded-[28px] bg-linear-to-br from-sky-50 via-[#eef3fb] to-teal-50 px-5 py-8 shadow-[0_10px_30px_rgba(15,23,42,0.06)] md:mx-6 md:my-16 md:px-8 md:py-10">
       <div className="mx-auto max-w-7xl">
         <div className="mb-6 flex items-center justify-center gap-2 text-center">
           <span className="hidden h-px w-20 bg-slate-300 sm:block" />
           <div>
-            <h2 className="font-serif text-2xl font-bold tracking-tight text-slate-900 md:text-3xl">
+            <h2 className="cc-h2">
               EMI Calculators
             </h2>
-            <p className="mt-2 text-xs text-slate-700 md:text-sm">Help your customers make informed decisions</p>
+            <p className="mt-2 text-sm leading-6 text-slate-600 md:text-base">Help your customers make informed decisions</p>
           </div>
           <span className="hidden h-px w-20 bg-slate-300 sm:block" />
         </div>
