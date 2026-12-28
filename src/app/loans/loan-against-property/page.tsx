@@ -6,6 +6,7 @@ import lapHeroImage from "@/assets/loans/lap-1.png";
 import lapApplyImage from "@/assets/loans/lap-3.png";
 import lapChargesImage from "@/assets/loans/lap-2.png";
 import { useAuth } from "@/lib/useAuth";
+import LoanRateNote from "@/components/LoanRateNote";
 import { TrustedCustomersStats } from "../../../components/loan/TrustedCustomersStats";
 
 const featureCards = [
@@ -315,6 +316,7 @@ export default function LoanAgainstPropertyPage() {
           <TrustedCustomersStats />
         </section>
       </div>
-    </main>
+            <LoanRateNote label="Loan Against Property" rate="8.95%" />
+      </main>
   );
 }
