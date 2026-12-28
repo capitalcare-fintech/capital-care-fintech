@@ -39,11 +39,11 @@ export function HowItWorks() {
         transition={{ duration: 0.45, ease: easeOut }}
         className="mb-10 text-center"
       >
-        <p className="text-xs font-semibold uppercase tracking-widest text-sky-600">Simple process</p>
-        <h2 className="mt-1 text-2xl font-bold tracking-tight text-slate-900 md:text-3xl">
+        <p className="text-sm font-semibold uppercase tracking-widest text-sky-600">Simple process</p>
+        <h2 className="mt-1 text-[28px] leading-tight font-bold tracking-tight text-slate-900 md:text-[34px]">
           Loan Provision Walkthrough
         </h2>
-        <p className="mx-auto mt-2 max-w-md text-sm text-slate-500">
+        <p className="mx-auto mt-2 max-w-xl text-base text-slate-600">
           How it Works — from application to disbursal in 3 easy steps
         </p>
       </motion.div>
@@ -68,8 +68,8 @@ export function HowItWorks() {
             <div className={`mt-2 inline-flex h-14 w-14 items-center justify-center rounded-2xl border ${color}`}>
               <Icon className="h-6 w-6" />
             </div>
-            <p className="font-bold text-slate-800">{title}</p>
-            <p className="text-sm leading-6 text-slate-500">{desc}</p>
+            <p className="text-xl font-bold text-slate-800">{title}</p>
+            <p className="text-base leading-7 text-slate-600">{desc}</p>
           </motion.div>
         ))}
       </div>

@@ -35,10 +35,10 @@ export function InDemandLoans() {
     <section id="in-demand-loans" className="w-full px-4 pt-14 md:px-6">
       <div className="flex items-end justify-between gap-4">
         <div>
-          <div className="text-xs font-semibold uppercase tracking-widest text-sky-700">
+          <div className="text-sm font-semibold uppercase tracking-widest text-sky-700">
             In-demand loans
           </div>
-          <h2 className="mt-2 text-2xl font-semibold tracking-tight text-slate-900 md:text-3xl">
+          <h2 className="mt-2 text-[28px] leading-tight font-semibold tracking-tight text-slate-900 md:text-[34px]">
             Popular picks right now
           </h2>
         </div>
@@ -79,20 +79,20 @@ export function InDemandLoans() {
 
               <div className="relative mt-3">
                 <div className="flex items-center justify-between gap-3">
-                  <div className={["text-2xl font-semibold", tone.title].join(" ")}>{card.title}</div>
+                  <div className={["text-[28px] leading-tight font-semibold", tone.title].join(" ")}>{card.title}</div>
                   <Link
                     href={card.applyHref}
                     onClick={(event) => event.stopPropagation()}
                     className={[
-                      "relative z-20 rounded-full border bg-white px-2.5 py-1 text-[11px] font-semibold",
+                      "relative z-20 rounded-full border bg-white px-3 py-1.5 text-xs font-semibold whitespace-nowrap",
                       tone.chip,
                     ].join(" ")}
                   >
                     Apply now
                   </Link>
                 </div>
-                <div className="mt-2 text-sm text-slate-700">{card.subtitle}</div>
-                <div className="mt-4 text-xs font-semibold uppercase tracking-widest text-slate-600">
+                <div className="mt-2 text-base text-slate-700">{card.subtitle}</div>
+                <div className="mt-4 text-sm font-semibold uppercase tracking-widest text-slate-600">
                   Explore →
                 </div>
               </div>

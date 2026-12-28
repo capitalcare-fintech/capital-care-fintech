@@ -28,7 +28,7 @@ const IMPORTANT_ROUTES = [
   "/home-loan-in-faridabad",
   "/business-loan-in-faridabad",
 
-  "/blog/cibil-score-kam-hai-loan-milega",
+  "/blog", "/blog/cibil-score-kam-hai-loan-milega",
   "/blog/faridabad-me-home-loan-documents",
 ] as const;
 
