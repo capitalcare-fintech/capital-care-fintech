@@ -50,6 +50,7 @@ export const NAV_ITEMS: NavItem[] = [
       { label: "Travel Insurance", href: "/insurance/travel-insurance" },
     ],
   },
+  { label: "Credit Score", href: "/credit-score" },
   { label: "Blog", href: "/blog" },
   { label: "About-us", href: "/about-us" },
   { label: "Contact-Us", href: "/contact-us" },
