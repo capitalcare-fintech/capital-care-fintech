@@ -194,7 +194,7 @@ export function CtaBand() {
 
 import InsuranceDetails from "@/components/insurance/InsuranceDetails";
 
-export function InsuranceSection() {
+export function InsuranceSection({ showCards = true }: { showCards?: boolean } = {}) {
   const items = [
     { title: "Health Insurance", desc: "Family floater, individual, senior citizen and top-up plans with cashless hospital options, waiting-period guidance and claim help.", href: "/insurance/health-insurance" },
     { title: "Life Insurance", desc: "Term, savings, ULIP, child and pension plans to protect family income and liabilities, with nominee claim support.", href: "/insurance/life-insurance" },
@@ -203,6 +203,7 @@ export function InsuranceSection() {
   ];
   return (
     <section id="insurance" className="w-full scroll-mt-24 bg-linear-to-b from-teal-50/60 via-white to-sky-50/70 px-4 py-14 md:px-6 md:py-16">
+      {showCards ? (
       <div className="mx-auto max-w-7xl">
         <div className="mb-10 text-center">
           <p className="cc-eyebrow">Insurance, Explained Simply</p>
@@ -224,6 +225,7 @@ export function InsuranceSection() {
           <Link href="/insurance#insurance-blogs" className="cc-btn cc-btn-secondary">Insurance Blogs Padhein</Link>
         </div>
       </div>
+      ) : null}
       <InsuranceDetails variant="health" />
     </section>
   );
