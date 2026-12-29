@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import BlogRelatedLinks from "@/components/blog/BlogRelatedLinks";
 
 export const metadata: Metadata = {
   title: "CIBIL Score Kam Hai, Loan Milega Kya? Faridabad Guide",
@@ -19,6 +20,7 @@ export default function Page() {
       <h2 className="mt-8 text-2xl font-bold">Faridabad me kahan apply karein?</h2>
       <p className="mt-2">Capital Care Fintech, Sector 20B Faridabad, aapka profile dekh kar sahi bank/NBFC option suggest karta hai. Pehle <Link className="underline" href="/personal-loan-in-faridabad">Personal Loan in Faridabad</Link> page dekhein, phir WhatsApp par eligibility check karein.</p>
       <a className="mt-6 inline-block rounded bg-emerald-600 px-5 py-3 font-semibold text-white" href="https://wa.me/919205559500">WhatsApp: 92055 59500</a>
+      <BlogRelatedLinks links={[{ href: "/credit-score", label: "Credit Score" }, { href: "/loans/personal-loan", label: "Personal Loan" }, { href: "/blog/cibil-score-improve-kaise-karein", label: "CIBIL Score Improve Kaise Karein" }]} />
     </main>
   );
 }
