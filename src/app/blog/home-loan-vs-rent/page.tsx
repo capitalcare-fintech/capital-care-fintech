@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import BlogRelatedLinks from "@/components/blog/BlogRelatedLinks";
 
 export const metadata: Metadata = {
   title: "Home Loan Ya Rent — Kya Better Hai? | Capital Care Fintech",
@@ -27,6 +28,7 @@ export default function Page() {
       <p className="mt-1">Zaroori nahi. EMI aapki monthly income ke hisaab se comfortable honi chahiye.</p>
       <p className="mt-8">Capital Care Fintech PAN India service deta hai. Apni zaroorat ke hisaab se sahi option samajhne ke liye dekhein: <Link className="underline" href="/loans/home-loan">Home Loan</Link>. Final approval aur rate bank/NBFC ke rules par depend karte hain — koi guaranteed approval ka dawa nahi kiya jata.</p>
       <a className="mt-6 inline-block rounded bg-emerald-600 px-5 py-3 font-semibold text-white" href="https://wa.me/919205559500">WhatsApp: 92055 59500</a>
+      <BlogRelatedLinks links={[{ href: "/loans", label: "All Loans" }, { href: "/blog/home-loan-prepayment-kab-karein", label: "Home Loan Prepayment Kab Karein" }]} />
     </main>
   );
 }
