@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import BlogRelatedLinks from "@/components/blog/BlogRelatedLinks";
 
 export const metadata: Metadata = {
   title: "Health Insurance Kyun Zaroori Hai? | Capital Care Fintech",
@@ -27,6 +28,7 @@ export default function Page() {
       <p className="mt-1">Senior citizens ke liye alag plan better rehta hai, kyunki unka risk aur premium alag hota hai.</p>
       <p className="mt-8">Capital Care Fintech PAN India service deta hai. Apni zaroorat ke hisaab se sahi option samajhne ke liye dekhein: <Link className="underline" href="/insurance/health-insurance">Health Insurance</Link>. Final approval aur rate bank/NBFC ke rules par depend karte hain — koi guaranteed approval ka dawa nahi kiya jata.</p>
       <a className="mt-6 inline-block rounded bg-emerald-600 px-5 py-3 font-semibold text-white" href="https://wa.me/919205559500">WhatsApp: 92055 59500</a>
+      <BlogRelatedLinks links={[{ href: "/insurance", label: "All Insurance" }, { href: "/blog/health-insurance-claim-reject-kyun", label: "Health Insurance Claim Reject Kyun Hota Hai" }]} />
     </main>
   );
 }
