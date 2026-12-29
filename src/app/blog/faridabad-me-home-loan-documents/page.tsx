@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import BlogRelatedLinks from "@/components/blog/BlogRelatedLinks";
 
 export const metadata: Metadata = {
   title: "Faridabad Me Home Loan Ke Documents — Poori List",
@@ -21,6 +22,7 @@ export default function Page() {
       <h2 className="mt-8 text-2xl font-bold">Documents ready hain, ab kya?</h2>
       <p className="mt-2"><Link className="underline" href="/home-loan-in-faridabad">Home Loan in Faridabad</Link> page par eligibility dekhein aur WhatsApp par documents bhej kar free eligibility check karwayein. Final approval bank/NBFC ki policy par depend karta hai.</p>
       <a className="mt-6 inline-block rounded bg-emerald-600 px-5 py-3 font-semibold text-white" href="https://wa.me/919205559500">WhatsApp: 92055 59500</a>
+      <BlogRelatedLinks links={[{ href: "/loans/home-loan", label: "Home Loan" }, { href: "/blog/home-loan-vs-rent", label: "Home Loan vs Rent" }]} />
     </main>
   );
 }
